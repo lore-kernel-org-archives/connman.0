@@ -1,93 +1,89 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=pass header.oldest-pass=0 smtp.remote-ip=52.101.84.120
+Authentication-Results: smtp.subspace.kernel.org; arc=pass header.oldest-pass=0 smtp.remote-ip=52.103.32.22
 ARC-Seal: i=2; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=pass;
-	t=1795521643;
-	b=XFFmpi0M+55bE6oxVppNyt1AhzbI+QQ4RusniOMEN0IsJWPt2DYwnY/pNlvxGTv5K+Wk
-	 lP3vDYXdo7t3yibmIT+B/02uqVGROQSOvefv/qxxZ2oKCh5UMk+EQWqK6Vo671WXDwpf0
-	 efjR0eDB61bGYDTS8Hax8RE2nuCuj7SLmJoDoFU0sMGV5xP/o5qT04YDfsz0UlhFv0iCY
-	 B9AtFocf7RLYeFWBe+gi2HS+d566yRCrV/ItwtX/BWoTHrUF5sPqD8o10g9kZkVJ/zZCz
-	 AgBPyFzx8GRLyVQIB5f6BKdusRu15BWn326Mk6rkNOCRXLhiqGWnAPpckG8BmQm7i/A==
+	t=1796222496;
+	b=keewY85AJvO4lMfLC8S7Xtgu+yuCO6M6eJBuLDsuaaqEeRj8HORzoTu0J8IcINirmq3B
+	 2qaMjls+Hs1HUg4uMQNoXZxKPdKIQ8b32wdbUHHNs9NzfPvdGuDizZMjR0LnBUW0ucJ9O
+	 V5vYH9RKz2MMLWn1ukfuU9387CU2Xk2SqI4AkIaB1mZIPWul+jihUZ5JsdGFWPsciqmOS
+	 KlozL/3wl138Gia7e7eDAVE52hd9UdkVDTUdQqhZtW3GMSmxXFEoBNo42HbgAubRZJTL1
+	 vNBDDxCPbruOMYVzdbKlrzHLeHUDbnbejjMdIofDl35FH0vuJ587raePOkdMNFR8TFw==
 ARC-Message-Signature: i=2; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1795521643;
-	h=DMARC-Filter:DKIM-Signature:Received:Received:From:To:Cc:Subject:
-	 Date:Message-ID:X-Mailer:In-Reply-To:References:
-	 Content-Transfer-Encoding:Content-Type:X-ClientProxiedBy:MIME-Version:
-	 X-MS-PublicTrafficType:X-MS-TrafficTypeDiagnostic:
-	 X-MS-Office365-Filtering-Correlation-Id:X-MS-Exchange-SenderADCheck:
-	 X-MS-Exchange-AntiSpam-Relay:X-Microsoft-Antispam:
-	 X-Microsoft-Antispam-Message-Info:X-Forefront-Antispam-Report:
+	a=rsa-sha256; c=relaxed/relaxed; t=1796222496;
+	h=DMARC-Filter:DKIM-Signature:Received:Received:Message-ID:Date:
+	 User-Agent:Content-Language:To:From:Subject:Content-Type:
+	 Content-Transfer-Encoding:X-ClientProxiedBy:
+	 X-Microsoft-Original-Message-ID:MIME-Version:
+	 X-MS-Exchange-MessageSentRepresentingType:X-MS-PublicTrafficType:
+	 X-MS-TrafficTypeDiagnostic:X-MS-Office365-Filtering-Correlation-Id:
+	 X-Microsoft-Antispam:X-Microsoft-Antispam-Message-Info:
 	 X-MS-Exchange-AntiSpam-MessageData-ChunkCount:
 	 X-MS-Exchange-AntiSpam-MessageData-0:X-OriginatorOrg:
 	 X-MS-Exchange-CrossTenant-Network-Message-Id:
 	 X-MS-Exchange-CrossTenant-AuthSource:X-MS-Exchange-CrossTenant-AuthAs:
 	 X-MS-Exchange-CrossTenant-OriginalArrivalTime:
 	 X-MS-Exchange-CrossTenant-FromEntityHeader:
-	 X-MS-Exchange-CrossTenant-Id:X-MS-Exchange-CrossTenant-MailboxType:
-	 X-MS-Exchange-CrossTenant-UserPrincipalName:
+	 X-MS-Exchange-CrossTenant-Id:
+	 X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg:
 	 X-MS-Exchange-Transport-CrossTenantHeadersStamped;
-	bh=TXsQJJj8RNp+dcrRjCadlVDPF7Y/4tD/SLItq9V9ROo=;
-	b=madKeN2vqS48G+oeUfR584wAiCR8t2+NcAKgTmL/m/ihJP0iFNuGOg4qJZ7esYsK1r+L
-	 juGDhMLk8JV7Twm7stJlAofOScNkTH0UrPW2Jo/6f7QPcUzuTHgVqEAUop7FYWt56g5fx
-	 /16rDfEmrTXXkDda6/4y31iOgZK2+HJhBB6sePts/GfVwYH436wvStfXO7OsUgjQBLXDO
-	 M5+bmZqrNtDq5M18m71JbyRJ2jKITaDgA1bj7e8PFHHSntSorEGtuqnFgE6obg8D18r2n
-	 fyAQ3kZWOlZOjM91a+f8BUoZ2/gEOjwwjCoX66sLCoqeN7nUTT92S6vI/sT7ZL8fRIQ==
+	bh=zTeRfafcJEsoWefeXVbKGS3Sk5X5sCvdadeXaPimNm4=;
+	b=Uk94QRTXU6ScBCU6TV19w1fWl+jwUhqFKxHAzpek43XtKdNlp9g/vujrAgDa6OEW1cHA
+	 Gh49fVYYg4CFe/Ccpdh4FRPUVVQ+Lc81fzmZK4cyY99UuyOYpYlZnRA/6JHIXPqZiolDt
+	 x3+fxjpHxop99KWcZhBpL511+2LHbC6dW1YYiQ+a9rZp7AHhapEosquPAmBgk7kh1oKD3
+	 El5hMZzg4i1wFsyGD0nE4hI0Qjc05i5DbPjIePojfNIi/qJN9jUIPoNSpDM0T7u7UPQW/
+	 2Ej82lJYxJtedrDy2KwVZyymCK2388aFNFRfr4yGRXFMuOuS/fmkRvvqMHYD6QO8vJQ==
 ARC-Authentication-Results: i=2; smtp.subspace.kernel.org; 
-	dmarc=pass header.from=kuleuven.be;
-	spf=pass smtp.mailfrom=kuleuven.be;
-	dkim=pass header.d=kuleuven.be header.i=@kuleuven.be header.a=rsa-sha256 header.s=selector1 header.b=UzwAKymG;
-	arc=pass header.oldest-pass=0 smtp.remote-ip=52.101.84.120
-Received: from DB3PR0202CU003.outbound.protection.outlook.com (mail-northeuropeazon11020120.outbound.protection.outlook.com [52.101.84.120])
+	dmarc=pass header.from=hotmail.com;
+	spf=pass smtp.mailfrom=hotmail.com;
+	dkim=pass header.d=hotmail.com header.i=@hotmail.com header.a=rsa-sha256 header.s=selector1 header.b=GnOknZKq;
+	arc=pass header.oldest-pass=0 smtp.remote-ip=52.103.32.22
+Received: from DB3PR0202CU003.outbound.protection.outlook.com (mail-northeuropeazolkn19010022.outbound.protection.outlook.com [52.103.32.22])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange ECDHE (secp384r1) server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 15A89606A321
-	for <connman@lists.linux.dev>; Tue, 24 Nov 2026 12:00:43 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 15A89606A321
-Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=reject dis=none) header.from=kuleuven.be
-Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=kuleuven.be
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id EF2A6606A31A
+	for <connman@lists.linux.dev>; Wed,  2 Dec 2026 14:41:35 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org EF2A6606A31A
+Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=hotmail.com
+Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=hotmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (1024-bit key, unprotected) header.d=kuleuven.be header.i=@kuleuven.be header.a=rsa-sha256 header.s=selector1 header.b=UzwAKymG
+	dkim=pass (2048-bit key, unprotected) header.d=hotmail.com header.i=@hotmail.com header.a=rsa-sha256 header.s=selector1 header.b=GnOknZKq
 ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
- b=C4/8Q0bvjHd2oJdKfTaUrmfCzVGBpOBOJb0bajn4MPY6j49im8TurHXPh4QgEdPuTasCjt++y1BREP7CVkCuqf3b1bnZMTvKS6bLPeyuTWJAmprFZgY6yGZm2m/OS4bymyZiDpxqxB3H0C2OtqyS9sLDvTp8PJqxbDCR3l34Xggnroy93ZCvbdM+k/mmPtlAidgYIe61X1pPeTSWr08cFF2SURErl4vttuBphK34fNXkq5HCHqLVg+CcFJ1nbNgMjvfHzmOyCSyOpr//adHeCLGrGCRafGinA+Gozt8+G+xA0YEhYjMsyZHpp1RW6Kqcp2xSmRvT0H2t2DFPjP6T5g==
+ b=pjLN84a28MxcgsSybqIrwWrEOLUiH0WmM2GC+i3urshpIAR4hyfJ/3xEUOkaV+7WZ2jbjs8MQBexjpexedyn9gHQs2LqdKooojjPNis1DbisnQBH+8VRd5XHHELT7LEfVHH5HXT9L68wn9/yfpycMJvJCCmTgmM3H6ohKHgobAwenY7ZJzCzg9FrPHvh3VFOPKf5tp/uHg618MtDbvCQsC4JbxBwjmvosfsf+/2cBZvCUqTd5Khoe8j6Sy5e4lSnV1m0507qKxaEkzroFlRa8GlVsvKuJCQYUoca7AJ/2+pPgIdgRwwE0nWHjiCeGAiRa9YoYzTPBOFJtzzJgcP9QA==
 ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
  s=arcselector10001;
  h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
- bh=TXsQJJj8RNp+dcrRjCadlVDPF7Y/4tD/SLItq9V9ROo=;
- b=QLGgZiSTkVQ1xaQHoEcmHPp5ND68yjtyZ656VGV89JqU4CjcgDik+RxNJthzvFpfYey2qwF9y5QqrpVKrd0xSWSkv8fs73rnVWfvfW4JmIVqnWINI7/E6f4eIrlsdtm0/oKTWkuyh+9QGEfYBDLb9XJfd8iIL0aqeHl1tRDxnTmQjpxcRLAakbAzMvPUvhV8NottvljeGlJDm6HM8Jbyv5j2+U7NDJ5Fi2Fubv28gdyNhx6AbLqmu7lYn3HIXPaVb+K39SdSHhgF5mD3tpLMuNMSotuOut/x5VEaDcah2FPAVjFUfBS7qwLrv+UZEW+IULbWSaSYhjzUDipcJjmtNA==
-ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=pass
- smtp.mailfrom=kuleuven.be; dmarc=pass action=none header.from=kuleuven.be;
- dkim=pass header.d=kuleuven.be; arc=none
-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=kuleuven.be;
+ bh=zTeRfafcJEsoWefeXVbKGS3Sk5X5sCvdadeXaPimNm4=;
+ b=M4JN5aV8Djc1mpvOOf7RHD7DEbXlXfzWH3TN7Ojhmef9LVBPbBu2De0wCk90S+sm0l98gGnYxQ6/n7mroYEioYq2Pp1nAXYltzrBzFfYatnWrKrT1lsw/uueLwPnexywK/vYtjXPsaUSwr8IcgRM8TcDpL62Lb9ltMh50oRHX1yR0LxAwX3cn2MCNo8vnm3/S43YFSrapL+O6JlaisOPVRdTM3Klcq25lbF5MPu9igcaUq/u+A75MLeSUAFaCAEqS8MDMhPPqEZZpizZr0lhyOeBGAnFmfjSHuRMDRtU70iTtTd2qn50nTCkr8cmOQF8+Z4jJulOYWTKDbzeFsne/Q==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=none; dmarc=none;
+ dkim=none; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=hotmail.com;
  s=selector1;
  h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-SenderADCheck;
- bh=TXsQJJj8RNp+dcrRjCadlVDPF7Y/4tD/SLItq9V9ROo=;
- b=UzwAKymGfe5Xryl2JIU8lkboFfprZy7Sl6drsh2mS45Wwv/8SvHCS7gtmEk6HrwQDiFqdgGmxdf7baGca/hM3DAnzV70OHbp4SebnpCb3B/vM8n1vzMmxu1YZUdDJotcHDymFENy5tSrhUoQuWllQqsDWYMYH15/nVa3p+EXsvc=
-Authentication-Results: mx.microsoft.com 1; dkim=none (message not signed)
- header.d=none;dmarc=none action=none header.from=kuleuven.be;
-Received: from MI9PR08MB763857.eurprd08.prod.outlook.com
- (2603:10a6:290:c0::16) by DBBPR08MB6026.eurprd08.prod.outlook.com
- (2603:10a6:10:1f6::22) with Microsoft SMTP Server (version=TLS1_2,
- cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.639.14; Tue, 24 Nov
- 2026 12:00:35 +0000
-Received: from MI9PR08MB763857.eurprd08.prod.outlook.com
- ([fe80::4f1d:a35e:c1b6:8b48]) by MI9PR08MB763857.eurprd08.prod.outlook.com
- ([fe80::4f1d:a35e:c1b6:8b48%7]) with mapi id 15.21.0639.012; Tue, 24 Nov 2026
- 12:00:35 +0000
-From: Mathy Vanhoef <Mathy.Vanhoef@kuleuven.be>
+ bh=zTeRfafcJEsoWefeXVbKGS3Sk5X5sCvdadeXaPimNm4=;
+ b=GnOknZKqDyIlM9Gau//7LtV6owOjsplQeaWwVNveOSWKHW9xnjz6IQF8E+zwwfePvPiCiX1pWwRtjfwyp1nu9s0JiIhUBAyt0dniU8VyNP74hVXIc9xkRo0ntubJGbox3u0QvE5xwJeVqrrmQiJGEirMVNT1ZSeizsVjRyOih4hkZbE0a0yT8mqbROqfMZnlgxAbg/QkXv5PhTSorIHwMBvHHSjC5sPXJrjXOM9369jvy/qYEjwSKp1/0zGrnHzPcX9xOpPrqnRkogDZEkkEKJ3roE5c4tA9RQv8ns5XprgcISnTfDz0J8VlUYh2h4VRXUgb2d6tYXqmZv8YmFG+fA==
+Received: from AM9PR02MB6721.eurprd02.prod.outlook.com (2603:10a6:20b:2c5::18)
+ by WA4PR02MB948095.eurprd02.prod.outlook.com (2603:10a6:1d0:31::11) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.688.10; Wed, 2 Dec
+ 2026 14:41:33 +0000
+Received: from AM9PR02MB6721.eurprd02.prod.outlook.com
+ ([fe80::7fc5:9a7e:92b9:bd7a]) by AM9PR02MB6721.eurprd02.prod.outlook.com
+ ([fe80::7fc5:9a7e:92b9:bd7a%4]) with mapi id 15.21.0688.009; Wed, 2 Dec 2026
+ 14:41:33 +0000
+Message-ID:
+ <AM9PR02MB67216089C148B1CA5B6A5A70944C2@AM9PR02MB6721.eurprd02.prod.outlook.com>
+Date: Wed, 2 Dec 2026 15:41:32 +0100
+User-Agent: Mozilla Thunderbird
+Content-Language: fr
 To: connman@lists.linux.dev
-Cc: denkenz@gmail.com,
-	marcel@holtmann.org,
-	Mathy Vanhoef <Mathy.Vanhoef@kuleuven.be>
-Subject: [PATCH 3/5] iwd: Provision 802.1X networks from the service configuration
-Date: Tue, 24 Nov 2026 13:00:27 +0100
-Message-ID: <20261124120029.1288258-4-Mathy.Vanhoef@kuleuven.be>
-X-Mailer: git-send-email 2.56.1
-In-Reply-To: <20261124120029.1288258-1-Mathy.Vanhoef@kuleuven.be>
-References: <20261124120029.1288258-1-Mathy.Vanhoef@kuleuven.be>
+From: Sebastian LUCAS <gomme600@hotmail.com>
+Subject: [RFC PATCH] wifi: retry saved services after transient connect-failed
+Content-Type: text/plain; charset=UTF-8; format=flowed
 Content-Transfer-Encoding: 8bit
-Content-Type: text/plain
-X-ClientProxiedBy: AM6P195CA0087.EURP195.PROD.OUTLOOK.COM
- (2603:10a6:209:87::20) To MI9PR08MB763857.eurprd08.prod.outlook.com
- (2603:10a6:290:c0::16)
+X-ClientProxiedBy: PR1P264CA0045.FRAP264.PROD.OUTLOOK.COM
+ (2603:10a6:102:2cb::9) To AM9PR02MB6721.eurprd02.prod.outlook.com
+ (2603:10a6:20b:2c5::18)
+X-Microsoft-Original-Message-ID:
+ <ee5286cc-cb6f-4658-923c-e41289f5f676@hotmail.com>
 X-Mailing-List: connman@lists.linux.dev
 List-Id: <connman.lists.linux.dev>
 List-Post: <mailto:connman@lists.linux.dev>
@@ -97,539 +93,340 @@ List-Unsubscribe: <mailto:connman+unsubscribe@lists.linux.dev>
 List-Owner: <mailto:connman+owner@lists.linux.dev>
 Precedence: list
 MIME-Version: 1.0
+X-MS-Exchange-MessageSentRepresentingType: 1
 X-MS-PublicTrafficType: Email
-X-MS-TrafficTypeDiagnostic: MI9PR08MB763857:EE_|DBBPR08MB6026:EE_
-X-MS-Office365-Filtering-Correlation-Id: 035e35db-b6a2-491a-b4bc-08df4a228c0c
-X-MS-Exchange-SenderADCheck: 1
-X-MS-Exchange-AntiSpam-Relay: 0
+X-MS-TrafficTypeDiagnostic: AM9PR02MB6721:EE_|WA4PR02MB948095:EE_
+X-MS-Office365-Filtering-Correlation-Id: c920cd62-bf0a-4189-de4b-08df50825c2d
 X-Microsoft-Antispam:
-	BCL:0;ARA:13230040|10070799003|23010399003|366016|786006|376014|1800799024|6133799003|18002099003|22082099003|3023799007|56012099006|5023799004|11063799006|261102123227099003|261021123027099003|261022105027099003|261021121427099003|261022075727099003|261026140227099003|261026121527099003|261009223027099003|10067099003|261028144727099003;
+	BCL:0;ARA:14566002|24021099003|41001999006|6090799003|39105399006|4140399003|25010399006|24071999003|37011999003|20031999006|23021999003|19110799012|25031999004|8060799015|5072599009|15080799012|5062599005|10035399007|40105399003|1602099012|440099028|3412199025|4302099013;
 X-Microsoft-Antispam-Message-Info:
-	Sa1uud2SDjATgZP5ilQFcYzu6X5awwcoBvb0sguePd4+kJ1Ch9+lMLEnX4g8iY2nMrmML9T9kayeQGEeYesjWDS0zKF0RNf4+pO+1/BjshkAlmHzlGCz6/p+Y5+eM39OcgxYjYfklapyuM1QTN3fi5RXzRyjJ5rqszp6uY92g0YsolcVf0dumrHECDNVd8BMHoxfrYEYkAjt3BtN8W9vbVfsko/HTWoRW0gHonK/p4kKvKky0wbuQUyVn5lHTboynLBI3CruWBqmnV/bjUB6kDFOiektjXVBOWYmsa3h8u5XJ6aQf213yKvMihwcJtJId3/R8RAwz1n9c5PR0sLknle//l7W9J19DzTJb1d2CkcrKcBAO0GE25syJGC8com3pLFXZe99k7AZk8mxHWFwWJHzmHw7CTMl8Xfudi9CMS4oRHUjJKNWQYs1gxiJH+/Ck3BWu7Tbk77EWPfN8JWgu2BauflhvjaKRucW/ZBxMbkPKaxkDJNVliyrCSgiWPXKt4kFeODhh3vH+XEb0EgV4wccLONuRuEGwECQqF2N41fDDYvcF4mlhlBwV++aqJQuxhD007tsbMoJkRwIXXmc+e5eQrEQMwkoPTlNJTWKLEX1oyovay1L6vyIxR6fTkrwMLeHDo7lnZ7sYBMlXLISXBJ8noF84j9Fwi34VO3NXoI=
-X-Forefront-Antispam-Report:
-	CIP:255.255.255.255;CTRY:;LANG:en;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:MI9PR08MB763857.eurprd08.prod.outlook.com;PTR:;CAT:NONE;SFS:(13230040)(10070799003)(23010399003)(366016)(786006)(376014)(1800799024)(6133799003)(18002099003)(22082099003)(3023799007)(56012099006)(5023799004)(11063799006)(261102123227099003)(261021123027099003)(261022105027099003)(261021121427099003)(261022075727099003)(261026140227099003)(261026121527099003)(261009223027099003)(10067099003)(261028144727099003);DIR:OUT;SFP:1102;
+	=?utf-8?B?ckNEUXppTU4zdHdQajNNZFk1bVZpOEl0SFowVFNsT2hoZ3BDUXJGbGxtVWhh?=
+ =?utf-8?B?dGFGbkFjdFdlSVdHWENQVUpKaVRTWEUxVENDZExtNjZVSGM5U0tFNmhjWnFl?=
+ =?utf-8?B?WmJ1TlVxWG9PNW5OM2hZV0pVTEd2MzBYdk1jZ1FzeUpBM2wrV0dKTUxGYVN0?=
+ =?utf-8?B?TTQwSDhzY2FvVmJyNW5mSk1LZWpHSC9DVVhFblVhVGl6QWdJNTlpd01IaDFz?=
+ =?utf-8?B?RllaOTZMR2paVTdITUh1SW13d2dTTjdZTUl0VzlBV2p1aU5BTm13eDRGZ00y?=
+ =?utf-8?B?NFFvN1dwcHRwSjNXZVRJRUNmTVRxY2pZdUExSlFNR05HdlhvR3BCOGRuVmRI?=
+ =?utf-8?B?bjlHL0JNbW8vTHlWa1h1UmxpYU9XaWlGSEp6dHR4M01UQzFjblVINm5wd0xE?=
+ =?utf-8?B?NjAwTjZ0b2M5VXRYN2dXUG5aZGhBTDczeVFUSllTNkwreWU1S2UxeTgzNXM1?=
+ =?utf-8?B?QmJ5VDIxRU9teHRTRTFTL21DSFNGbEkrMUJxNms0YmxDenA0dzZnMDVwUCtF?=
+ =?utf-8?B?em9sS1BFUTJselJPQnZOSUtZQ1h6aFdPVW5BV0ExZTlBdmtCOVdpNnE2YU1N?=
+ =?utf-8?B?Zk93eklMdWIwTWZwdWZJa1JIYU9tT1J6N1dTZnJ4RDdQWjczRllBTEJaL3VM?=
+ =?utf-8?B?Ny9LYkNRRUtQWkxGTm1tQUNhSmJVeDJ4TFBPRWxLbFdUWEUwUnhPUU9vMVBK?=
+ =?utf-8?B?TXBnYXN2d2QyZ1dMRzVSMys1aHQwV2t5dXhnSVFWcXlGTS90VHVaRzVHNERk?=
+ =?utf-8?B?cGdUYnVLYk95TGMxNVI4cFpNZlUwOGxKSnJ1eTlETEIvOFJ1OExBNHJTTzVi?=
+ =?utf-8?B?dTVGTy9VN1EwTTlxN3lIeUxoY3RyRUVFSnVkQUN5YmpaaExSeUlWTE1kV3M0?=
+ =?utf-8?B?UVJhOUpySElnZW1ielB1c1JsWFppWDZQb2ZHQ1JIdjRCckJIK2F1ZExwWm9i?=
+ =?utf-8?B?eElyNldxYTBhVFVmYlFaWUR5K1lqK2J6QTZINllzckFjY0lldVpnNjErcGYw?=
+ =?utf-8?B?eVNaQmIzbDd2a0Z5bkxUZDZmOTNZVFhSU0VFZmdzOWQ5Zm9QRWYzdE9RbTJ2?=
+ =?utf-8?B?aEUyLzRCVU0wTUdLMWtMU2RhVFphdnhCZUN6ckN6bW5EVkZRMUQ0TEl5SUty?=
+ =?utf-8?B?dE1qU1ZYMmZZb0ljbkVwUS9YdnZjalZOenFkU09vdGU5REJUTXJrN3ZldEhH?=
+ =?utf-8?B?NHltOU9FSzZUZ3VsUmhGMXc5U25uZjVZOUhmNEJwR2xuZ1lrT0czQVhnd3pR?=
+ =?utf-8?B?bTAyTjRxSmJnUFNGZkNTK0J1TXROR3Y5MFNjTjRtUmpPOC9UNzByR1BZbnZr?=
+ =?utf-8?B?RjlBMTFoMjU3OFF5VHVBdHErRWlrOTRkcTRzWkFqOERwbzZDSGp5eHJuQWJX?=
+ =?utf-8?B?NUhVTk44VUpRWk1MZVE1NXY4QTZMNVVEWWVjaSs3YU9MZENqblNpem50YzlB?=
+ =?utf-8?B?Q1IzVkk0Z21TbHk2OWZvTkw4RE5wYXdYcUx1Tk5XblBaZFZlWlVUZGhqcS9i?=
+ =?utf-8?B?b2RzYStUcjlzZHJiSmJBWlBUSUF2L2RwOU9ZYlFvS2dkS0NvdTlldkN4bTdP?=
+ =?utf-8?Q?wWgh41mvMzb+F+vhDlZLXW7G3t5XI1dgsf+49uUQ/gXc/s?=
 X-MS-Exchange-AntiSpam-MessageData-ChunkCount: 1
 X-MS-Exchange-AntiSpam-MessageData-0:
-	=?us-ascii?Q?LqLb0fP0SujpgHnQEzkjK3s+ny/82542aaw24Xy0EoqKP/M2LMw5Bjttcc2m?=
- =?us-ascii?Q?okTVzaTHoWw4iUwY1E1SE5BATYWtZLNKxRaPKD5i9xK6m4ocFK0ijjeUYJnu?=
- =?us-ascii?Q?1xwk6swSO7pKmPZMgea1bkiapucBOsG3AZtpJKSC/8iECoAjzkMON+Xj8Tlo?=
- =?us-ascii?Q?Z5Zi7ynmTpXFXo5VIwuAVBPziFBTFwwWRmdudx3hLcl8kz2rR9KPD093aMBD?=
- =?us-ascii?Q?Lpxe8n528Eq6fR6iGP0ypJ3QNOdpRN+l897JwPo6sDlnIdK/TWUW1MbS1k2T?=
- =?us-ascii?Q?innoTawkUqEEV7zTc3FgidbW+n8qlXmxjrO8O8UhvqcxGfOF48sm0kn762uk?=
- =?us-ascii?Q?Xc2IpP6Eeq2cBOLOwci9wiN8OUo48MZAfpoSv6CrKNacLT7TsYYHy+tSqo6m?=
- =?us-ascii?Q?AmuORWl4ZZI/KF8XuknsuvEY9ajmQgTupshrgltyHURIFnnG2JrgEfci5m0p?=
- =?us-ascii?Q?igLkI/qytOaLzzOSPwVMwMgvrOV6VGxPL4+f8iqKGzEtuddJi67WiUh4DcW0?=
- =?us-ascii?Q?swm5htwhB8N6K9WcNFMmvBIk92u+mMGcgK9c+YIJOrDaXjJDN9TtKoCHf0YP?=
- =?us-ascii?Q?3+g85dCsbwe0j9O6wEASZZDvBnNJ5wVfslRJWpWSz6qGiS5tmmSSYkqBlm5z?=
- =?us-ascii?Q?onyvFDC5Occj9BjKQo742xF9AC/WMoLnZtuy/T4EpCg1zKcB18r5wZWNXKHM?=
- =?us-ascii?Q?c9JaiAqhVmO4fzYSFh5PveCMD6qPguDrJ3gonhVIKxfCqEM/ylhWuarrVVa/?=
- =?us-ascii?Q?mBNm8Hhd1Ybp0cjZ0shAMAuptJu9+5F79faP5prQ6O9q12lBCn9aDdZAB8vH?=
- =?us-ascii?Q?5roGxmGrZNj/dCLL+5P8Rypamw1YCiF9zp/FkDDNQknOJGF1Oz4OY7zeNycp?=
- =?us-ascii?Q?zp8vycwKye1fJDkTyao2DIH+AHXnOlcnchc9TWvfrZLvbuQq1mg/12S5jzpZ?=
- =?us-ascii?Q?1gjzDDlsN2Yf8pUG3RFThd+0sIHrCTvMrRojE16WgnrW3++diY1l7vbbHxyC?=
- =?us-ascii?Q?+FF5HVFo132Bv0k53t+MMsTFHEtkfiZiLBdd24U370FST9f5xybqgfZb0bX9?=
- =?us-ascii?Q?T+nfCFKek3RPyuHlbDy4AU0d5DP4o934IPtXFJczgoKbLHwdXsFzrwkc9o5a?=
- =?us-ascii?Q?wzSmh7t5DUNUjXxPR6OnPr1sGrrsavkjB6yYV99OUWhW1IK5+QY0QiuefP6c?=
- =?us-ascii?Q?VJZBuvZjZW/5RVkwGj/cWfKq6e9/1F92CH5CP3TpyeIPwdfBXPE1VAPGOCgU?=
- =?us-ascii?Q?J0CJYNF2S1eVSQavl2PnYDMoSjilMNRNL+i4eISMhQryVbR/0fqYT7gyIsBE?=
- =?us-ascii?Q?FCz8k4E+0PqXWgDF0lSZBVu7WClBmXelaKc1Vlg73G9Ouio+FmC1kj3b5x1E?=
- =?us-ascii?Q?9CllfU4B/nm6bETO6Pv5VywWqqWaEMZvBWZDVcrLg/dwvxLZOY+R1Scs5W53?=
- =?us-ascii?Q?NR8YeK531ipap63Ul24MhKeFMTSxpOmkcYNADuKvqfdpAkBt9pn+yRFJUk9A?=
- =?us-ascii?Q?HyuEz00FyZC7pSYJJNsT/z+e0n2bZBHHIpM6zepJ6Hp8B+JDLKIeTiJqTE6e?=
- =?us-ascii?Q?Xs1A5LoVikEpufAZ2vjf9sesJeqa39NpWRHAmwIwAuY5d6FHXCrsfmwzZ9ry?=
- =?us-ascii?Q?QV0wk/cRsNyVoYRdU/UMu3/gb3vsqPywhDcwfBzFqR6trpaw+Cz/RB14aUmr?=
- =?us-ascii?Q?4D6Vqv8RhT6ixbGPMj7hTAj32gepMMGNxh6BbV2CaERWj1T3ZOBX/7SELnuw?=
- =?us-ascii?Q?0QdzoLFeVrzBmw7ZaQgjGV2VYbgdzAuaM3Yy3rELtzzaEH0if5q9?=
-X-OriginatorOrg: kuleuven.be
-X-MS-Exchange-CrossTenant-Network-Message-Id: 035e35db-b6a2-491a-b4bc-08df4a228c0c
-X-MS-Exchange-CrossTenant-AuthSource: MI9PR08MB763857.eurprd08.prod.outlook.com
+	=?utf-8?B?NWxwMTFFRVoxV1ZkQmNoaFFaNVpBUEpkRlFUeklzaEZ1eHI4UU54Z250blJC?=
+ =?utf-8?B?RGhWWloxTmpyQm9raTY0MXZPYWsxQlVVV3pqSkpGTUJlbytqQndrZXdxdTRH?=
+ =?utf-8?B?MXUvUy80d3QycnI1Q3BDU0JOeWJLSHNEVXp2WTZ1S3ZDWFBIYUVUMTY3bDJZ?=
+ =?utf-8?B?c1IyQWdLekxNaEo3ZHB4c09XNjQ0YjgrTHQrK3RKVEczMXM1NlRjQVNyME0y?=
+ =?utf-8?B?V3hpZmgrRFRoR2ROcDNzUEp3NGxTLyt1YnBVbU11Mk9HL2hDbmhTWjRBN1JP?=
+ =?utf-8?B?VGJGbmxiRlhoY254bXM3NUQzQk9sdWFwL3ZWZVdlSEJBME82T3Y1czRONE95?=
+ =?utf-8?B?YXlQTHNmdVY1anBHOG1rNTdDSjZuWGxJSTlQaWhTVDNIa3NSR3I4bjRjMUZO?=
+ =?utf-8?B?NVVvNXh3QklaamoxWjVuMHBmcTJRUnNhWmpOclVZNk5sakxyTVpHd1BTSEhu?=
+ =?utf-8?B?M0tqdk9OcmRZaE5sb0dFR2JZR1cxbjVHcGxxRlRCbUYvNDVuNkNsL1VEYzVO?=
+ =?utf-8?B?ZlBNbng0MW5HYTB6Y21VZVVRZzJ4Wm5kTllZd0FoaEVqbEJIaXZIZWhlUUdM?=
+ =?utf-8?B?K1QweGx0YUF5UHJJWHFmamNKcWxobVF3dzJ1SEhESDRxZTRDKzRyL0NIV0tj?=
+ =?utf-8?B?dDRpekRtcncwUTZmampHVjFndUhTZEVHbHFQa01nanIzaDhxdEZ0aXdjUS9z?=
+ =?utf-8?B?RmUzczVqdGtnTmpzVHhvU1BObm1mS3RaUXFmUzg1SGcxWXdjLzBQWlBxTjVJ?=
+ =?utf-8?B?bUR5NUJiS2VTUTF5aFFheUN6UGswSnZIY2ZQVE5rdEZtVkM4MDVmNDlXRFM4?=
+ =?utf-8?B?MndaSEJDS2JEZ01wSVpPNEJscHpXUHRnYzNhT3lIbUdKQVArUExUSXZiWlNm?=
+ =?utf-8?B?d3FHRWtBenBnOHZMU1NrU0xpZXFWZUVxdzNEOVVtNS81ZkwwWlJ3aFZOMTFP?=
+ =?utf-8?B?NHVVMWRSS0NNTG54ZDB2VEh0bGtUc3dleDFwem9xcHByenBGRUc2bzZGUjF0?=
+ =?utf-8?B?RTRsMTVZcE9ZUnpIZHRoLzZuVCt3SlF1aVpPekQ0VmVoUk94TkFWSFJqRFFU?=
+ =?utf-8?B?ZW5UL0V4bE1wdkw2U0JHTnFqVlhDNmNhR2RBcktKWHFwcGJ1d05VSU1HbXZT?=
+ =?utf-8?B?QVNaTGpnQzl1ekt2VmRFMXBRdHlXbHFKdXcyUVc3VitJQ2FDbElEUy9UM3JF?=
+ =?utf-8?B?aDh2WVBGRkhoeDNoZWJYaDJGSUthajU4QW50YkZjcFh2Ym5vckZMeXNycEl2?=
+ =?utf-8?B?V0JtaWFxTGpUMExiMXZsRGdXcWtIQ1l4RkhmVjNkRnduamkzZVdMMWZEY28w?=
+ =?utf-8?B?aUh4ZkFNU1pSYmxROWlmcjJzUDJKclBCbUlGRzcrTVgxM1ovSzFkcU5yZ1Iy?=
+ =?utf-8?B?TGhYeGNJREg3bjl5NXEvdUpBcjAzTm5GL2lsVmpadXFSVjZpeW9iTnRxV1pF?=
+ =?utf-8?B?T293d0JieWVQc09oRjkwV3RhUzlxUyszY2Q4dy9paElPcXZ5WURLMEhrZDc1?=
+ =?utf-8?B?NUhHc0VQWkxYYnFBWlpnUUpROG12YVhSSUxzT1ZDaWRUYjJ0R0twM2o2MEg0?=
+ =?utf-8?B?NHNzcEx0UVZhb1Y2eTlCaEJ0Tk12b3EyOHVwQ2dmazZ1Z1MzYWlUMlJpRkJ1?=
+ =?utf-8?B?SVFzUkJjSWJubldJUUtpazJxQlVhSW9xL2llR2pHU0F3cXlnaUI1QkQvVkdu?=
+ =?utf-8?B?SHNVQ2RXUnp3STczODNGNVM1OHlua3U4QTljL1k3M0poUFRBeFlkMWxFZEtF?=
+ =?utf-8?B?ZjRzMHhRZDJPZ3h5aWpkeHphSTU3TWxnMk5oaFlqTzkxSlNPVldvT24ycEFa?=
+ =?utf-8?B?eEh0MDk4UHBPa1huUjBNY2JOdEo3Z1dnZWVWZ05kTzlOWExGMGh1NzlnYjJU?=
+ =?utf-8?Q?NBz4aER+kZetV?=
+X-OriginatorOrg: sct-15-20-9412-4-msonline-outlook-9f624.templateTenant
+X-MS-Exchange-CrossTenant-Network-Message-Id: c920cd62-bf0a-4189-de4b-08df50825c2d
+X-MS-Exchange-CrossTenant-AuthSource: AM9PR02MB6721.eurprd02.prod.outlook.com
 X-MS-Exchange-CrossTenant-AuthAs: Internal
-X-MS-Exchange-CrossTenant-OriginalArrivalTime: 24 Nov 2026 12:00:34.9743
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 02 Dec 2026 14:41:33.4654
  (UTC)
 X-MS-Exchange-CrossTenant-FromEntityHeader: Hosted
-X-MS-Exchange-CrossTenant-Id: 3973589b-9e40-4eb5-800e-b0b6383d1621
-X-MS-Exchange-CrossTenant-MailboxType: HOSTED
-X-MS-Exchange-CrossTenant-UserPrincipalName: u2vF0SJqjgCr/z8K/N1z6EwrTxDcAQjn0jA6plvIFBqIbeU/8IkkD10+CPFBRMucQ9RX5njqAzrNYmubt5f2bMR4AOJaLQYRjY+xSzogiNU=
-X-MS-Exchange-Transport-CrossTenantHeadersStamped: DBBPR08MB6026
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg:
+	00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: WA4PR02MB948095
 
-iwd only connects to 802.1X networks for which it has a settings file,
-see iwd.network(5), and unlike wpa_supplicant it has no D-Bus API to
-pass the EAP settings when connecting. Connecting to an 802.1X service
-provisioned in a ConnMan configuration file therefore fails with
-net.connman.iwd.NotConfigured, unless a matching settings file was
-written to iwd's storage directory by hand.
+If a reconnect starts while an AP is still coming up, it can end in
+connect-failed. After that, the autoconnect filter skips the service
+even when a later scan finds the network again.
 
-Write this file from the service's settings instead, through a new
-optional provision callback of the network driver. It is called when a
-configuration is loaded or changed, so that iwd knows the network and
-can connect to it automatically, and again when connecting, so that iwd
-always has the current settings. When iwd does not know the network
-yet, the connection is started once iwd reports it as known.
+Make a saved wifi service eligible for one normal autoconnect pass
+when a successful scan sees it again and autoconnect is enabled. Use
+an exponential backoff (5 to 60s) and reset it on success. Existing
+candidate ordering and restrictions for explicit disconnects and other
+errors stay the same.
 
-Only the [Security] group of the file is written, other settings that
-iwd keeps in it are preserved. Removing the configuration forgets the
-known network, after which iwd removes the file itself.
-
-SubjectMatch, AltSubjectMatch and DomainSuffixMatch have no iwd
-equivalent and are ignored with a warning.
-
-Co-authored-by: Rathan Appana <rathan.appana@kuleuven.be>
+Signed-off-by: Sebastian <gomme600@hotmail.com>
 ---
- include/network.h |   1 +
- plugins/iwd.c     | 281 ++++++++++++++++++++++++++++++++++++++++++++--
- src/config.c      |   1 +
- src/connman.h     |   2 +
- src/network.c     |  13 +++
- src/service.c     |  20 ++++
- 6 files changed, 306 insertions(+), 12 deletions(-)
+Hi,
 
-diff --git a/include/network.h b/include/network.h
-index d8ebb232..b6411941 100644
---- a/include/network.h
-+++ b/include/network.h
-@@ -165,6 +165,7 @@ struct connman_network_driver {
- 	int (*connect) (struct connman_network *network);
- 	int (*disconnect) (struct connman_network *network);
- 	int (*forget) (struct connman_network *network);
-+	int (*provision) (struct connman_network *network);
- 	int (*set_autoconnect) (struct connman_network *network,
- 				bool autoconnect);
- };
-diff --git a/plugins/iwd.c b/plugins/iwd.c
-index 7cfec424..b857c2ea 100644
---- a/plugins/iwd.c
-+++ b/plugins/iwd.c
-@@ -25,6 +25,7 @@
- 
- #include <errno.h>
- #include <string.h>
-+#include <sys/stat.h>
- #include <stdbool.h>
- #include <linux/if_ether.h>
- 
-@@ -57,6 +58,7 @@ static bool agent_registered;
- 
- #define IWD_SERVICE			"net.connman.iwd"
- #define IWD_PATH			"/"
-+#define IWD_STORAGEDIR			"/var/lib/iwd"
- #define IWD_AGENT_MANAGER_INTERFACE	"net.connman.iwd.AgentManager"
- #define IWD_ADAPTER_INTERFACE		"net.connman.iwd.Adapter"
- #define IWD_DEVICE_INTERFACE		"net.connman.iwd.Device"
-@@ -109,6 +111,11 @@ struct iwd_network {
- 	char *type;
- 	bool connected;
- 	char *known_network;
-+	/*
-+	 * Connect() deferred until iwd has picked up the 802.1X settings
-+	 * file we just wrote and reports the network as known.
-+	 */
-+	bool connect_pending;
- 
- 	struct iwd_device *iwdd;
- 	struct connman_network *network;
-@@ -306,25 +313,200 @@ static void abort_pending_network(struct iwd_device *iwdd,
- 	iwdd->pending_network = NULL;
- }
- 
--static int cm_network_connect(struct connman_network *network)
-+/*
-+ * iwd only connects to 802.1X networks it has a settings file for, see
-+ * iwd.network(5). The file name follows iwd's storage_get_network_file_path():
-+ * the SSID itself if it only has alphanumerics, '-', '_' and ' ', otherwise
-+ * '=' followed by the SSID in hex.
-+ */
-+static char *iwd_8021x_file_path(const char *ssid)
- {
--	struct iwd_network *iwdn = connman_network_get_data(network);
--	struct iwd_device *iwdd;
--	int err;
-+	const char *c;
-+	GString *path;
- 
--	if (!iwdn || !iwdn->iwdd)
-+	for (c = ssid; *c; c++)
-+		if (!g_ascii_isalnum(*c) && !strchr("-_ ", *c))
-+			break;
+Would ConnMan be open to retrying a saved wifi service after a
+transient connect-failed once a later scan sees the network again?
+
+We hit this on a Yocto device running ConnMan 1.43, wpa_supplicant 2.10
+and mwifiex. Connected to a WPA2-PSK hotspot (Favorite=true,
+AutoConnect=true), cycling the hotspot caused an autoconnect attempt to
+time out during auth before association/4-way handshake. ConnMan went
+to State=failure with Error=connect-failed and stayed stuck there even
+after the hotspot came back, until we manually triggered a connect.
+
+Looking at master, autoconnect still skips services in failure. This
+seems related to the older "Fix autoconnect after rejection" thread [1]
+and the recent "Forgive transient errors" series [2], except here we
+need to recover after the connection attempt has already finished.
+
+Is this policy and layering acceptable upstream? Mainly wondering if
+connect-failed is too broad given the earlier concern about stale
+credentials. If needed, we could limit it to personal networks
+(PSK/SAE) or look for a more specific timeout signal instead.
+
+Note: the diff below is against 1.43 (where we ran our hotspot cycling
+tests). If the approach looks good, I'll rebase onto master and send a
+proper patch.
+
+[1] https://www.mail-archive.com/connman@lists.01.org/msg01425.html
+[2] 
+https://lore.kernel.org/connman/20260415101501.1048919-2-johannes@dividat.com/T/
+
+Thanks,
+Sebastian
+
+diff --git a/include/device.h b/include/device.h
+--- a/include/device.h
++++ b/include/device.h
+@@ -96,6 +96,7 @@
+  bool connman_device_get_scanning(struct connman_device *device,
+                  enum connman_service_type type);
+  void connman_device_reset_scanning(struct connman_device *device);
++void connman_device_wifi_scan_completed(struct connman_device *device);
+
+  int connman_device_set_string(struct connman_device *device,
+                      const char *key, const char *value);
+diff --git a/plugins/wifi.c b/plugins/wifi.c
+--- a/plugins/wifi.c
++++ b/plugins/wifi.c
+@@ -1313,6 +1313,9 @@
+      scanning = connman_device_get_scanning(device, 
+CONNMAN_SERVICE_TYPE_WIFI);
+
+      if (scanning) {
++        if (result == 0)
++            connman_device_wifi_scan_completed(device);
 +
-+	if (!*c)
-+		return g_strdup_printf("%s/%s.8021x", IWD_STORAGEDIR, ssid);
-+
-+	path = g_string_new(IWD_STORAGEDIR "/=");
-+	for (c = ssid; *c; c++)
-+		g_string_append_printf(path, "%02x", (unsigned char) *c);
-+	g_string_append(path, ".8021x");
-+
-+	return g_string_free(path, FALSE);
-+}
-+
-+/*
-+ * connman's Phase2 follows wpa_supplicant: "EAP-<method>" (and GTC with
-+ * TTLS) is an inner EAP method, anything else is a TTLS non-EAP method.
-+ * iwd names the latter Tunneled-<method>.
-+ */
-+static char *iwd_phase2_method(const char *eap, const char *phase2)
-+{
-+	if (g_str_has_prefix(phase2, "EAP-"))
-+		return g_strdup(phase2 + strlen("EAP-"));
-+
-+	if (g_ascii_strcasecmp(eap, "ttls") || !g_strcmp0(phase2, "GTC"))
-+		return g_strdup(phase2);
-+
-+	if (!g_strcmp0(phase2, "MSCHAPV2"))
-+		return g_strdup("Tunneled-MSCHAPv2");
-+
-+	return g_strdup_printf("Tunneled-%s", phase2);
-+}
-+
-+/* "AB:CD:..." as stored by connman to the plain hex iwd expects */
-+static char *iwd_server_cert_hash(const char *hash)
-+{
-+	GString *hex = g_string_new(NULL);
-+	const char *c;
-+
-+	for (c = hash; *c; c++)
-+		if (*c != ':')
-+			g_string_append_c(hex, g_ascii_tolower(*c));
-+
-+	return g_string_free(hex, FALSE);
-+}
-+
-+static void set_8021x_string(GKeyFile *keyfile, const char *prefix,
-+				const char *key, const char *value)
-+{
-+	char *name;
-+
-+	if (!value)
-+		return;
-+
-+	name = g_strdup_printf("%s%s", prefix, key);
-+	g_key_file_set_string(keyfile, "Security", name, value);
-+	g_free(name);
-+}
-+
-+/*
-+ * Writes the iwd settings file for an 802.1X network from the service's
-+ * WiFi.* settings, so connman's own service config is the only one needed.
-+ * Only the [Security] group is replaced, anything iwd keeps in the file
-+ * itself (e.g. [Settings] AutoConnect) is preserved.
-+ */
-+static int provision_8021x(struct iwd_network *iwdn)
-+{
-+	struct connman_network *network = iwdn->network;
-+	const char *eap = connman_network_get_string(network, "WiFi.EAP");
-+	const char *identity, *anonymous_identity, *phase2, *hash;
-+	GKeyFile *keyfile;
-+	char *path, *prefix, *method, *data = NULL, *old = NULL;
-+	int err = 0;
-+
-+	if (!eap)
- 		return -EINVAL;
- 
--	iwdd = iwdn->iwdd;
--	if (iwdd->disconnecting) {
--		if (g_strcmp0(iwdn->path, iwdd->pending_network)) {
--			abort_pending_network(iwdd,
--					CONNMAN_NETWORK_ERROR_CONNECT_FAIL);
--			iwdd->pending_network = g_strdup(iwdn->path);
-+	if (g_ascii_strcasecmp(eap, "peap") &&
-+			g_ascii_strcasecmp(eap, "ttls") &&
-+			g_ascii_strcasecmp(eap, "tls")) {
-+		connman_warn("EAP method %s is not supported with iwd", eap);
-+		return -EOPNOTSUPP;
-+	}
-+
-+	if (connman_network_get_string(network, "WiFi.SubjectMatch") ||
-+			connman_network_get_string(network,
-+						"WiFi.AltSubjectMatch") ||
-+			connman_network_get_string(network,
-+						"WiFi.DomainSuffixMatch"))
-+		connman_warn("%s: SubjectMatch, AltSubjectMatch and "
-+				"DomainSuffixMatch are not supported with "
-+				"iwd, ignoring them", iwdn->name);
-+
-+	path = iwd_8021x_file_path(iwdn->name);
-+	method = g_ascii_strup(eap, -1);
-+	prefix = g_strdup_printf("EAP-%s-", method);
-+
-+	keyfile = g_key_file_new();
-+	g_key_file_load_from_file(keyfile, path, G_KEY_FILE_KEEP_COMMENTS,
-+					NULL);
-+	g_key_file_remove_group(keyfile, "Security", NULL);
-+
-+	if (!g_key_file_has_group(keyfile, "Settings"))
-+		g_key_file_set_boolean(keyfile, "Settings", "AutoConnect",
-+					iwdn->cm_autoconnect);
-+
-+	identity = connman_network_get_string(network, "WiFi.Identity");
-+	anonymous_identity = connman_network_get_string(network,
-+						"WiFi.AnonymousIdentity");
-+
-+	set_8021x_string(keyfile, "EAP-", "Method", method);
-+	set_8021x_string(keyfile, "EAP-", "Identity",
-+			anonymous_identity ? anonymous_identity : identity);
-+
-+	set_8021x_string(keyfile, prefix, "CACert",
-+			connman_network_get_string(network, "WiFi.CACertFile"));
-+	set_8021x_string(keyfile, prefix, "ServerDomainMask",
-+			connman_network_get_string(network, "WiFi.DomainMatch"));
-+
-+	hash = connman_network_get_string(network, "WiFi.ServerCertHash");
-+	if (hash) {
-+		char *hex = iwd_server_cert_hash(hash);
-+
-+		set_8021x_string(keyfile, prefix, "ServerCertHash", hex);
-+		g_free(hex);
-+	}
-+
-+	if (!g_ascii_strcasecmp(eap, "tls")) {
-+		set_8021x_string(keyfile, prefix, "ClientCert",
-+				connman_network_get_string(network,
-+						"WiFi.ClientCertFile"));
-+		set_8021x_string(keyfile, prefix, "ClientKey",
-+				connman_network_get_string(network,
-+						"WiFi.PrivateKeyFile"));
-+		set_8021x_string(keyfile, prefix, "ClientKeyPassphrase",
-+				connman_network_get_string(network,
-+						"WiFi.PrivateKeyPassphrase"));
-+	} else {
-+		phase2 = connman_network_get_string(network, "WiFi.Phase2");
-+		if (phase2) {
-+			char *phase2_method = iwd_phase2_method(eap, phase2);
-+
-+			set_8021x_string(keyfile, prefix, "Phase2-Method",
-+						phase2_method);
-+			g_free(phase2_method);
-+		}
-+
-+		set_8021x_string(keyfile, prefix, "Phase2-Identity", identity);
-+		set_8021x_string(keyfile, prefix, "Phase2-Password",
-+				connman_network_get_string(network,
-+						"WiFi.Passphrase"));
-+	}
-+
-+	data = g_key_file_to_data(keyfile, NULL, NULL);
-+	g_file_get_contents(path, &old, NULL, NULL);
-+
-+	if (g_strcmp0(old, data)) {
-+		DBG("writing %s", path);
-+
-+		/* holds the password, keep it readable by root only */
-+		if (!g_file_set_contents(path, data, -1, NULL) ||
-+				chmod(path, 0600) < 0) {
-+			connman_error("Failed to write %s", path);
-+			err = -EIO;
- 		}
--		return -EINPROGRESS;
- 	}
- 
-+	g_free(old);
-+	g_free(data);
-+	g_key_file_free(keyfile);
-+	g_free(prefix);
-+	g_free(method);
-+	g_free(path);
-+
-+	return err;
-+}
-+
-+static int network_connect(struct iwd_network *iwdn)
-+{
-+	struct iwd_device *iwdd = iwdn->iwdd;
-+	int err;
-+
- 	if (!g_dbus_proxy_method_call(iwdn->proxy, "Connect",
- 			NULL, cm_network_connect_cb,
- 			g_strdup(iwdn->path), g_free)) {
-@@ -344,6 +526,66 @@ out:
- 	return err;
- }
- 
-+static int cm_network_connect(struct connman_network *network)
-+{
-+	struct iwd_network *iwdn = connman_network_get_data(network);
-+	struct iwd_device *iwdd;
-+	int err;
-+
-+	if (!iwdn || !iwdn->iwdd)
-+		return -EINVAL;
-+
-+	iwdd = iwdn->iwdd;
-+	if (iwdd->disconnecting) {
-+		if (g_strcmp0(iwdn->path, iwdd->pending_network)) {
-+			abort_pending_network(iwdd,
-+					CONNMAN_NETWORK_ERROR_CONNECT_FAIL);
-+			iwdd->pending_network = g_strdup(iwdn->path);
-+		}
-+		return -EINPROGRESS;
-+	}
-+
-+	if (!g_strcmp0(iwdn->type, "8021x")) {
-+		err = provision_8021x(iwdn);
-+		if (err < 0)
-+			return err;
-+
-+		/*
-+		 * iwd notices a new settings file through inotify; Connect()
-+		 * before that fails with NotConfigured, so wait for the
-+		 * network's KnownNetwork property to show up.
-+		 */
-+		if (!iwdn->known_network) {
-+			DBG("%s waiting for iwd to load the settings",
-+								iwdn->path);
-+			iwdn->connect_pending = true;
-+			connman_network_set_associating(network, true);
-+			return -EINPROGRESS;
-+		}
-+	}
-+
-+	return network_connect(iwdn);
-+}
-+
-+/*
-+ * A provisioned service's config was loaded or changed: write the settings
-+ * file now, so iwd knows the network and can autoconnect to it. Removing
-+ * the config forgets the known network (cm_network_forget()), and iwd then
-+ * deletes the file itself.
-+ */
-+static int cm_network_provision(struct connman_network *network)
-+{
-+	struct iwd_network *iwdn = connman_network_get_data(network);
-+
-+	if (!iwdn)
-+		return -EINVAL;
-+
-+	if (g_strcmp0(iwdn->type, "8021x"))
-+		return 0;
-+
-+	return provision_8021x(iwdn);
-+}
-+
- static void cm_network_forget_cb(DBusMessage *message, void *user_data)
- {
- 	struct iwd_known_network *iwdkn;
-@@ -465,6 +707,13 @@ static int cm_network_disconnect(struct connman_network *network)
- 		return -EINVAL;
- 
- 	iwdd = iwdn->iwdd;
-+
-+	if (iwdn->connect_pending) {
-+		iwdn->connect_pending = false;
-+		connman_network_set_associating(network, false);
-+		return 0;
-+	}
-+
- 	if (iwdd->disconnecting)
- 		return -EALREADY;
- 
-@@ -634,6 +883,7 @@ static struct connman_network_driver network_driver = {
- 	.connect		= cm_network_connect,
- 	.disconnect		= cm_network_disconnect,
- 	.forget		= cm_network_forget,
-+	.provision		= cm_network_provision,
- 	.set_autoconnect	= cm_network_set_autoconnect,
- };
- 
-@@ -1285,6 +1535,13 @@ static void network_property_change(GDBusProxy *proxy, const char *name,
- 			iwdkn->cm_autoconnect = iwdn->cm_autoconnect;
- 			update_auto_connect(iwdkn);
- 		}
-+
-+		if (iwdn->connect_pending) {
-+			iwdn->connect_pending = false;
-+			if (network_connect(iwdn) != -EINPROGRESS)
-+				connman_network_set_error(iwdn->network,
-+					CONNMAN_NETWORK_ERROR_CONNECT_FAIL);
-+		}
- 	}
- }
- 
-diff --git a/src/config.c b/src/config.c
-index 5fb75337..de3b04ec 100644
---- a/src/config.c
-+++ b/src/config.c
-@@ -1459,6 +1459,7 @@ static int try_provision_service(struct connman_config_service *config,
- 
- 	if (type == CONNMAN_SERVICE_TYPE_WIFI) {
- 		provision_service_wifi(config, service, network);
-+		__connman_service_provision_network(service);
- 	}
- 
- 	__connman_service_mark_dirty();
+          connman_device_set_scanning(device,
+                  CONNMAN_SERVICE_TYPE_WIFI, false);
+      }
 diff --git a/src/connman.h b/src/connman.h
-index 1afa02d1..7f9b99c4 100644
 --- a/src/connman.h
 +++ b/src/connman.h
-@@ -655,6 +655,7 @@ void __connman_network_set_device(struct connman_network *network,
- int __connman_network_connect(struct connman_network *network);
- int __connman_network_disconnect(struct connman_network *network);
- int __connman_network_forget(struct connman_network *network);
-+int __connman_network_provision(struct connman_network *network);
- int __connman_network_clear_ipconfig(struct connman_network *network,
- 					struct connman_ipconfig *ipconfig);
- int __connman_network_enable_ipconfig(struct connman_network *network,
-@@ -800,6 +801,7 @@ int __connman_service_disconnect(struct connman_service *service);
- void __connman_service_set_active_session(bool enable, GSList *list);
- void __connman_service_auto_connect(enum connman_service_connect_reason reason);
- bool __connman_service_remove(struct connman_service *service);
-+void __connman_service_provision_network(struct connman_service *service);
- void __connman_service_set_hidden_data(struct connman_service *service,
- 				gpointer user_data);
- void __connman_service_return_error(struct connman_service *service,
-diff --git a/src/network.c b/src/network.c
-index 5b81c225..d136a5cb 100644
---- a/src/network.c
-+++ b/src/network.c
-@@ -2086,6 +2086,19 @@ int __connman_network_forget(struct connman_network *network)
- 	return 0;
- }
- 
-+int __connman_network_provision(struct connman_network *network)
+@@ -787,6 +787,7 @@
+  int __connman_service_disconnect(struct connman_service *service);
+  void __connman_service_set_active_session(bool enable, GSList *list);
+  void __connman_service_auto_connect(enum 
+connman_service_connect_reason reason);
++void __connman_service_wifi_scan_completed(struct connman_device *device);
+  bool __connman_service_remove(struct connman_service *service);
+  void __connman_service_set_hidden_data(struct connman_service *service,
+                  gpointer user_data);
+diff --git a/src/device.c b/src/device.c
+--- a/src/device.c
++++ b/src/device.c
+@@ -764,6 +764,11 @@
+                  mark_network_available, NULL);
+  }
+
++void connman_device_wifi_scan_completed(struct connman_device *device)
 +{
-+	DBG("network %p", network);
-+
-+	if (!network->driver)
-+		return -EUNATCH;
-+
-+	if (network->driver->provision)
-+		return network->driver->provision(network);
-+
-+	return 0;
++    __connman_service_wifi_scan_completed(device);
 +}
 +
- int __connman_network_clear_ipconfig(struct connman_network *network,
- 					struct connman_ipconfig *ipconfig)
- {
+  /**
+  - connman_device_set_scanning:
+  - @device: device structure
 diff --git a/src/service.c b/src/service.c
-index 6109eef6..2c68d6af 100644
 --- a/src/service.c
 +++ b/src/service.c
-@@ -10205,6 +10205,26 @@ static void prepare_8021x(struct connman_service *service)
- 							service->phase2);
- }
- 
-+/*
-+ * Hands a provisioned 802.1X service's settings to the network driver
-+ * right away, for backends that keep their own copy of them (iwd)
-+ * instead of getting them on each connect.
-+ */
-+void __connman_service_provision_network(struct connman_service *service)
+@@ -40,6 +40,8 @@
+  #include "connman.h"
+
+  #define CONNECT_TIMEOUT        120
++#define WIFI_RETRY_INITIAL_DELAY    5
++#define WIFI_RETRY_MAX_DELAY    60
+
+  #define VPN_AUTOCONNECT_TIMEOUT_DEFAULT 1
+  #define VPN_AUTOCONNECT_TIMEOUT_STEP 30
+@@ -156,6 +158,9 @@
+      bool hidden;
+      bool ignore;
+      bool autoconnect;
++    bool wifi_retry_scan;
++    unsigned int wifi_retry_delay;
++    gint64 wifi_retry_after;
+      struct timeval modified;
+      unsigned int order;
+      char *name;
+@@ -6623,25 +6628,49 @@
+      return true;
+  }
+
+-static bool is_ignore(struct connman_service *service)
+-{
+-    if (!service->autoconnect)
+-        return true;
++static bool can_autoconnect(struct connman_service *service)
 +{
-+	if (!service->network ||
-+			service->security != CONNMAN_SERVICE_SECURITY_8021X)
-+		return;
++    if (!service->autoconnect || service->ignore)
++        return false;
+
+      if (service->roaming &&
+          !connman_setting_get_bool("AutoConnectRoamingServices"))
+-        return true;
+-
+-    if (service->ignore)
+-        return true;
+-
+-    if (service->state == CONNMAN_SERVICE_STATE_FAILURE)
+-        return true;
+-
+-    if (!is_ipconfig_usable(service))
+-        return true;
+-
+-    return false;
++        return false;
 +
-+	if (service->passphrase)
-+		connman_network_set_string(service->network,
-+				"WiFi.Passphrase", service->passphrase);
-+
-+	prepare_8021x(service);
-+
-+	__connman_network_provision(service->network);
++    return is_ipconfig_usable(service);
 +}
 +
- static int service_connect(struct connman_service *service)
- {
- 	int err;
--- 
-2.53.0
++static bool is_ignore(struct connman_service *service)
++{
++    return service->state == CONNMAN_SERVICE_STATE_FAILURE ||
++        !can_autoconnect(service);
++}
++
++static bool wifi_failure_can_retry(struct connman_service *service)
++{
++    return service->type == CONNMAN_SERVICE_TYPE_WIFI &&
++        service->state == CONNMAN_SERVICE_STATE_FAILURE &&
++        service->error == CONNMAN_SERVICE_ERROR_CONNECT_FAILED &&
++        service->network &&
++        connman_network_get_available(service->network);
++}
++
++void __connman_service_wifi_scan_completed(struct connman_device *device)
++{
++    gint64 now = g_get_monotonic_time();
++    GList *link;
++
++    for (link = service_list; link; link = link->next) {
++        struct connman_service *service = link->data;
++
++        if (!wifi_failure_can_retry(service) || !service->favorite ||
++                !can_autoconnect(service))
++            continue;
++
++        if (connman_network_get_device(service->network) == device &&
++                now >= service->wifi_retry_after)
++            service->wifi_retry_scan = true;
++    }
+  }
+
+  static void disconnect_on_last_session(enum connman_service_type type)
+@@ -6824,6 +6853,8 @@
+      ignore[CONNMAN_SERVICE_TYPE_VPN] = true;
+
+      for (list = services; list; list = list->next) {
++        bool retry_wifi;
++
+          service = list->data;
+
+          if (ignore[service->type]) {
+@@ -6865,8 +6896,10 @@
+              return autoconnecting;
+          }
+
+-        if (is_ignore(service) || service->state !=
+-                CONNMAN_SERVICE_STATE_IDLE)
++        retry_wifi = service->wifi_retry_scan &&
++                wifi_failure_can_retry(service);
++        if (!can_autoconnect(service) || (!retry_wifi &&
++                service->state != CONNMAN_SERVICE_STATE_IDLE))
+              continue;
+
+          if (autoconnect_already_connecting(service, autoconnecting)) {
+@@ -6878,6 +6911,15 @@
+          DBG("service %p %s %s", service, service->name,
+              (preferred) ? "preferred" : reason2string(reason));
+
++        if (retry_wifi) {
++            service->wifi_retry_scan = false;
++            service->wifi_retry_delay = CLAMP(
++                service->wifi_retry_delay * 2,
++                WIFI_RETRY_INITIAL_DELAY, WIFI_RETRY_MAX_DELAY);
++            service->wifi_retry_after = g_get_monotonic_time() +
++                (gint64)service->wifi_retry_delay * G_USEC_PER_SEC;
++        }
++
+          if (__connman_service_connect(service, reason) == 0)
+              service_indicate_state(service);
+
+@@ -6894,7 +6936,7 @@
+  {
+      enum connman_service_connect_reason reason = GPOINTER_TO_UINT(data);
+      bool autoconnecting = false;
+-    GList *preferred_tech;
++    GList *preferred_tech, *link;
+
+      autoconnect_id = 0;
+
+@@ -6909,6 +6951,13 @@
+
+      if (!autoconnecting || active_count)
+          auto_connect_service(service_list, reason, false);
++
++    /* A scan result authorizes a retry in this autoconnect pass only. */
++    for (link = service_list; link; link = link->next) {
++        struct connman_service *service = link->data;
++
++        service->wifi_retry_scan = false;
++    }
+
+      return FALSE;
+  }
+@@ -9093,6 +9142,9 @@
+
+      case CONNMAN_SERVICE_STATE_READY:
+          clear_error(service);
++        service->wifi_retry_scan = false;
++        service->wifi_retry_delay = 0;
++        service->wifi_retry_after = 0;
+
+          if (service->new_service &&
+                  __connman_stats_service_register(service) == 0) {
 
