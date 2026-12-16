@@ -1,61 +1,61 @@
 Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=91.232.154.24
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
 	t=1797419116;
-	b=vIix1xYjwCiBTgdhuIQBzpqlwFGTXpqGME/biDt5iSnApyvzXxayAZC2n6OItDRDzxHv
-	 k1cYCf1GpAUa7boOLq3f4sRNXRkWlvx3XVDT8UZkIDGqIly5cvuJxaFXIgvqsQQlabwE5
-	 RF7kgOmvDjBOJhMDe+wpgeAPLvbyuLaZu/sfaPK2yPJxrYKDiIFT0AzEYFwnqzRig/Ijc
-	 M9XJULEVAzmslLCtqAJ9zrl1mlKyBNlfZmLREYY715CG1MFbhRBhv5hjAPhSW0rWfggzP
-	 rtzvl5t7YhmmAcCOl3nY9VRsqYFnk4NH+XXLa3Nx98NDXcBRLmi8CSgaSFDyn8/YmwA==
+	b=fv6gqhqIc4hi5r5IV4yHDat4yUZb4dwanwI4uCyhDGODw6mKYLF3rvBkkx+ZDf/HA7UY
+	 jD3342yiL034Qq+eAI0y6GPpEWeP2EKkSRcl/ejUtasVOohHbgIx0qWpuH82BuQARQ+XV
+	 MqaBPsTQJbM+FPiCCOfBZgPF851r4fWYW6Jipe8FLGHrzoUt7lx2N/M4c6tvg1A1k0YMo
+	 Hv4jlFmh6PqtzbFmaqcPqLChFZ1gkTR3qg0Ybl0kMTCPiQ6MqVlVRmlmd58sGfALpZznJ
+	 VxU8pB9sA1pGnqIFCZ8MKFfy+jPUiKeXfIUfotJhIibtCLO/CYehW0+jIJqp6HzKWFg==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
 	a=rsa-sha256; c=relaxed/relaxed; t=1797419116;
 	h=DMARC-Filter:DKIM-Signature:Received:From:To:Subject:Date:Message-ID:
 	 X-Mailer:In-Reply-To:References:MIME-Version:
 	 Content-Transfer-Encoding:X-Rspam-Score:X-Rspam-Report;
-	bh=O3hXxizGyu5Hv7IaHdXBGR/QVmoy7LeJ2DVoTrFNmrQ=;
-	b=jdqPu2rATXOzwOdmkrT4tJX5yoY3CrpxTr1lsTOK4JRQxOFrhU7APnBAU7xDRuXJcrJ3
-	 JwIukZIK9tKpNVAYd8ktTPRPeO0QGykuxNz2IQYxKBkAo3OfQI3VKOR+ScC+HPVsjVQe/
-	 WnKyLD2I8Xa4S2ZSMczxFNptlX2DGV0oK+b+OUhLqesPHiEn3BCsWh+QZuHVx4jj5njvk
-	 Kv7djnswv8Y1G+BjhTgTXKD8KaEP7ScEafxgXWWQ+TYeuNnXoDXFg6zWfxeReDpKw4pmJ
-	 lS2r44d3EA63Id5GO3zFCRuE51V5XQpka3gpLpK42un5p5PtGaVnDj7Ko1pMPdWIDOQ==
+	bh=pnT3ACmZqg4ZtAQt/qpUEhC2bMTDDiSr2DufpHfP/lo=;
+	b=v4e7HtY30amEd1UglQPwHqXrsttXqpub8kT25I7gmAoEvIhIFB5vwU0huPn0uNe0r6p4
+	 RsLbG7PoS2bbfUSlhgdidvvQlG9nMuP4Ms1gykE2027S828W1UQsAzYh29DPbmg0XQGxx
+	 g/umzxRT82VGUTFGzf3Dr6gbkTEIYMVAAYFGPpfBO19U3fvgAP/IwK9i0WG5l4P82xq5B
+	 nYrBBqoyIuU6idMfcNRC9bzQsNRfZTuX00g4BVYmoHwwYM7JLvk6z+9JdsVx8uNeLgCQx
+	 p2PBzi7oNTEUFrFDaodrjfFF5jc1FrEGPWZvyXOrAcPHmIK45RfziyBs/CGJUVE3WUA==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=fail header.from=jolla.com;
 	spf=pass smtp.mailfrom=kapsi.fi;
-	dkim=pass header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b=rUsItWPS;
+	dkim=pass header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b=tZdIoq49;
 	arc=none smtp.remote-ip=91.232.154.24
 Received: from mail.kapsi.fi (mail-auth.kapsi.fi [91.232.154.24])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange ECDHE (prime256v1) server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 9D2A8606A320
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id F290B606A327
 	for <connman@lists.linux.dev>; Wed, 16 Dec 2026 11:05:15 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 9D2A8606A320
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org F290B606A327
 Authentication-Results: smtp.subspace.kernel.org; dmarc=fail (p=none dis=none) header.from=jolla.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=kapsi.fi
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b=rUsItWPS
+	dkim=pass (2048-bit key) header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b=tZdIoq49
 DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed; d=kapsi.fi;
 	s=20161220; h=Content-Transfer-Encoding:MIME-Version:References:In-Reply-To:
 	Message-ID:Date:Subject:To:From:Sender:Reply-To:Cc:Content-Type:Content-ID:
 	Content-Description:Resent-Date:Resent-From:Resent-Sender:Resent-To:Resent-Cc
 	:Resent-Message-ID:List-Id:List-Help:List-Unsubscribe:List-Subscribe:
 	List-Post:List-Owner:List-Archive;
-	bh=O3hXxizGyu5Hv7IaHdXBGR/QVmoy7LeJ2DVoTrFNmrQ=; b=rUsItWPS5stcABIWJ1l2lyXCw6
-	V+Iziq98bNk58z4xY+/E1HeQ9mZcQOHt0DkFlpfRrIdgvjR/nvtNxsbw6ImSkasWHyECRqca2HDhi
-	cKGO16SI68KSDsceMYcKDZ/90gLs4t2uRn9Pub8F+llbf7hP81H2k2OoKmm4WxnMTNiUcDY5A7vQI
-	MlDvWkeKgDWWwoFnEAcGOf8be43mFtVyBK3eo7Da0BLMHhgRT++dh/Ox9+LrEtDlMqQGnTjGMzHXd
-	xB9fyn88G5CEiBUXPq5EBnmPjqS3mrgwIkaKJPVrcI7KbfRNd+smf7FkR8h/MoxsH68T5y1RNUINp
-	Icii6P2Q==;
+	bh=pnT3ACmZqg4ZtAQt/qpUEhC2bMTDDiSr2DufpHfP/lo=; b=tZdIoq4956ZijRR4oRgGqD1nqc
+	xJjt2Wkh+fG1s77EYJplJ1iOyPjPxoJeo6D4GQXq+YhldFo4fSKbS4sojUdSFodanOzlzrn2QWCZF
+	g0yu48DOl5FCSEhv8WzQtH4FZtaK9LCIKQG1Fk5x7nR0B4U0h/k2rj6Wj6ItsgLBnxOP47UyIJgbo
+	F/yQb0Qx3lhsUFxwODO/2u2gMUAXfgz2+d6fffEqeSZN8LvZ1dv5SR9SfuAaVAN021To/fhgBFFqg
+	ebxxG9vYCCryL95klrnOxbQWoiVSGqU1BvPvUVDoDt9mmh38Jf6DYQgkTIUjwnb0tHXFs/Tff+fhA
+	AiMozvSA==;
 Received: from [2a10:a5c0:37:6500:92b5:fdaa:cfcb:1d21] (helo=jl-x230.local)
 	by mail.kapsi.fi with esmtpsa (Exim 4.98.2)
 	(envelope-from <jussi.laakkonen@jolla.com>)
-		id 1xdmon-0000000BFTK-46TY
+		id 1xdmos-0000000BFTK-0yZl
 	for connman@lists.linux.dev;
 	Wed, 16 Dec 2026 13:05:14 +0200
 From: Jussi Laakkonen <jussi.laakkonen@jolla.com>
 To: connman@lists.linux.dev
-Subject: [PATCH 28/41] main: Add StorageRoot perms and default to 755.
-Date: Wed, 16 Dec 2026 12:59:00 +0200
-Message-ID: <20261216105953.1634433-29-jussi.laakkonen@jolla.com>
+Subject: [PATCH 29/41] technology: Create settings file in user change post command
+Date: Wed, 16 Dec 2026 12:59:01 +0200
+Message-ID: <20261216105953.1634433-30-jussi.laakkonen@jolla.com>
 X-Mailer: git-send-email 2.47.3
 In-Reply-To: <20261216105953.1634433-1-jussi.laakkonen@jolla.com>
 References: <20261216105953.1634433-1-jussi.laakkonen@jolla.com>
@@ -69,7 +69,7 @@ List-Owner: <mailto:connman+owner@lists.linux.dev>
 Precedence: list
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-X-Rspam-Score: -1.5 (-)
+X-Rspam-Score: -1.1 (-)
 X-Rspam-Report: Action: no action
  Symbol: RCVD_TLS_ALL(0.00)
  Symbol: FROM_HAS_DN(0.00)
@@ -79,7 +79,7 @@ X-Rspam-Report: Action: no action
  Symbol: TO_DN_NONE(0.00)
  Symbol: TO_MATCH_ENVRCPT_ALL(0.00)
  Symbol: MIME_GOOD(-0.10)
- Symbol: BAYES_HAM(-2.93)
+ Symbol: BAYES_HAM(-2.54)
  Symbol: RCVD_VIA_SMTP_AUTH(0.00)
  Symbol: ARC_NA(0.00)
  Symbol: ASN(0.00)
@@ -96,7 +96,7 @@ X-Rspam-Report: Action: no action
  X-Symbol: TO_DN_NONE(0.00); None of the recipients have display names
  X-Symbol: TO_MATCH_ENVRCPT_ALL(0.00); All of the recipients match the envelope
  X-Symbol: MIME_GOOD(-0.10); Known content-type [text/plain]
- X-Symbol: BAYES_HAM(-2.93); Message probably ham, probability:  [99.70%]
+ X-Symbol: BAYES_HAM(-2.54); Message probably ham, probability:  [97.95%]
  X-Symbol: RCVD_VIA_SMTP_AUTH(0.00); Authenticated hand-off was seen in Received headers
  X-Symbol: ARC_NA(0.00); ARC signature absent
  X-Symbol: ASN(0.00) [asn:202246, ipnet:2a10:a5c0::/36, country:FI]
@@ -105,107 +105,74 @@ X-Rspam-Report: Action: no action
  X-Symbol: RCPT_COUNT_ONE(0.00); One recipient [1]
  X-Symbol: KAPSI_OUTBOUND(0.00); Sent by a member with SMTP AUTH; the sending host is not judged
  X-Symbol: R_MISSING_CHARSET(0.50); Charset header is missing
- Message-ID: 20261216105953.1634433-29-jussi.laakkonen@jolla.com
+ Message-ID: 20261216105953.1634433-30-jussi.laakkonen@jolla.com
  X-Milter-Del: X-Spam
 
-Add a StorageRootPermissions configuration variable to be used to define
-the permissions for the main StorageRoot dir. The StorageRoot is now
-created with the set permissions, which defaults to 755. For other
-content below the StorageRoot the StorageDirPermissions are used.
+Move the global offline mode initialization from
+__connman_technology_init() into a separate function that can be called
+also when the __connman_technology_load_from_config() is called as a
+post-user change function by storage.c and there is no settings file for
+a new user. This ensures the same functionality as when multi-user is
+disabled, the initialization creates default settings file with offline
+mode only. This change affects only to new users and the function as a
+post() function still returns 'false' as there is nothing to process in
+this case, all technologies are still off as changing away from previous
+user has disabled them.
 
-This directory is attempted to be created at startup.
-__connman_storage_create_dir() will return error only when the dir
-cannot be created, no error is returned with EEXIST.
+With return value false the function still indicates that the post()
+call was not complete. In this case it is a bit misleading to printout
+the message as warning so changed to debug only, since this is a quite
+normal action to do with new users.
 ---
- src/main.c | 26 +++++++++++++++++++++++---
- 1 file changed, 23 insertions(+), 3 deletions(-)
+ src/technology.c | 21 ++++++++++++++++-----
+ 1 file changed, 16 insertions(+), 5 deletions(-)
 
-diff --git a/src/main.c b/src/main.c
-index 7978ca9d..f8ab4ecf 100644
---- a/src/main.c
-+++ b/src/main.c
-@@ -43,6 +43,7 @@
+diff --git a/src/technology.c b/src/technology.c
+index 0c08caa6..bb90cea8 100644
+--- a/src/technology.c
++++ b/src/technology.c
+@@ -1925,6 +1925,14 @@ bool __connman_technology_disable_all(void)
+ 	return ret;
+ }
  
- #define DEFAULT_INPUT_REQUEST_TIMEOUT (120 * 1000)
- #define DEFAULT_BROWSER_LAUNCH_TIMEOUT (300 * 1000)
-+#define DEFAULT_STOGAGE_ROOT_PERMISSIONS (0755)
- #define DEFAULT_STORAGE_DIR_PERMISSIONS (0700)
- #define DEFAULT_STORAGE_FILE_PERMISSIONS (0600)
- #define DEFAULT_UMASK (0077)
-@@ -121,6 +122,7 @@ static struct {
- 	char **tethering_technologies;
- 	bool persistent_tethering_mode;
- 	char *storage_root;
-+	mode_t storage_root_permissions;
- 	mode_t storage_dir_permissions;
- 	mode_t storage_file_permissions;
- 	mode_t umask;
-@@ -161,6 +163,7 @@ static struct {
- 	.single_tech = false,
- 	.tethering_technologies = NULL,
- 	.persistent_tethering_mode = false,
-+	.storage_root_permissions = DEFAULT_STOGAGE_ROOT_PERMISSIONS,
- 	.storage_dir_permissions = DEFAULT_STORAGE_DIR_PERMISSIONS,
- 	.storage_file_permissions = DEFAULT_STORAGE_FILE_PERMISSIONS,
- 	.umask = DEFAULT_UMASK,
-@@ -204,6 +207,7 @@ static struct {
- #define CONF_TETHERING_TECHNOLOGIES      "TetheringTechnologies"
- #define CONF_PERSISTENT_TETHERING_MODE  "PersistentTetheringMode"
- #define CONF_STORAGE_ROOT               "StorageRoot"
-+#define CONF_STORAGE_ROOT_PERMISSIONS   "StorageRootPermissions"
- #define CONF_STORAGE_DIR_PERMISSIONS    "StorageDirPermissions"
- #define CONF_STORAGE_FILE_PERMISSIONS   "StorageFilePermissions"
- #define CONF_UMASK                      "Umask"
-@@ -246,6 +250,7 @@ static const char *supported_options[] = {
- 	CONF_TETHERING_TECHNOLOGIES,
- 	CONF_PERSISTENT_TETHERING_MODE,
- 	CONF_STORAGE_ROOT,
-+	CONF_STORAGE_ROOT_PERMISSIONS,
- 	CONF_STORAGE_DIR_PERMISSIONS,
- 	CONF_STORAGE_FILE_PERMISSIONS,
- 	CONF_UMASK,
-@@ -669,6 +674,9 @@ static void parse_config(GKeyFile *config, const char *file)
- 	connman_settings.storage_root = __connman_config_get_string(config,
- 				GENERAL_GROUP, CONF_STORAGE_ROOT, NULL);
- 
-+	parse_perm(config, GENERAL_GROUP, CONF_STORAGE_ROOT_PERMISSIONS,
-+				&connman_settings.storage_root_permissions);
++static void initialize_offline_mode(void)
++{
++	global_offlinemode = connman_technology_load_offlinemode();
 +
- 	parse_perm(config, GENERAL_GROUP, CONF_STORAGE_DIR_PERMISSIONS,
- 				&connman_settings.storage_dir_permissions);
- 
-@@ -1246,6 +1254,7 @@ int main(int argc, char *argv[])
- 	DBusConnection *conn;
- 	DBusError err;
- 	guint signal;
-+	int fs_err;
- 
- 	context = g_option_context_new(NULL);
- 	g_option_context_add_main_entries(context, options, NULL);
-@@ -1306,9 +1315,20 @@ int main(int argc, char *argv[])
- 				connman_settings.storage_dir_permissions,
- 				connman_settings.storage_file_permissions);
- 
--	if (__connman_storage_create_dir(STORAGEDIR,
--				connman_settings.storage_dir_permissions)) {
--		connman_error("failed to create storage directory");
-+	fs_err = __connman_storage_create_dir(connman_settings.storage_root,
-+				connman_settings.storage_root_permissions);
-+	if (fs_err)
-+		connman_error("failed to create storage root %s: %s "
-+					"settings cannot be saved.",
-+					connman_settings.storage_root,
-+					strerror(-fs_err));
++	/* This will create settings file if it is missing */
++	connman_technology_save_offlinemode();
++}
 +
-+	fs_err = __connman_storage_create_dir(STORAGEDIR,
-+				connman_settings.storage_dir_permissions);
-+	if (fs_err) {
-+		connman_error("failed to create storage directory %s: %s "
-+					"settings cannot be saved",
-+					STORAGEDIR, strerror(-fs_err));
- 	} else {
- 		if (__connman_storage_register_dbus(STORAGE_DIR_TYPE_MAIN,
- 					&storage_callbacks))
+ bool __connman_technology_enable_from_config()
+ {
+ 	GSList *list;
+@@ -1937,7 +1945,13 @@ bool __connman_technology_enable_from_config()
+ 
+ 	keyfile = __connman_storage_load_global();
+ 	if (!keyfile) {
+-		connman_warn("No global settings found, all techs are off.");
++		/*
++		 * When the settings file does not exist create it similarly to
++		 * technology is initialization. This concerns new users only.
++		 */
++		initialize_offline_mode();
++
++		DBG("No global settings found, all techs are off.");
+ 		return false;
+ 	}
+ 
+@@ -2272,10 +2286,7 @@ int __connman_technology_init(void)
+ 	rfkill_list = g_hash_table_new_full(g_direct_hash, g_direct_equal,
+ 							NULL, free_rfkill);
+ 
+-	global_offlinemode = connman_technology_load_offlinemode();
+-
+-	/* This will create settings file if it is missing */
+-	connman_technology_save_offlinemode();
++	initialize_offline_mode();
+ 
+ 	return 0;
+ }
 -- 
 2.47.3
 
