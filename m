@@ -1,61 +1,61 @@
 Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=91.232.154.24
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1797418839;
-	b=Y7FGw/6NBqZGikuKKCpTshi8PrMyhoAPxJjrwCgVH27uYBGw8vzQbcdHQnEW1JJ0Vf1p
-	 bA5dSN/cLXGNK3iY35cFYta9QnBX1MoakFqK4AS3rb6b+gSFxWkEFEeT0qTgwdxhAXBl7
-	 sUfc3lYZmmxFkIkGsZKmLN8wDjri+kEDlbi4tojR2QFJweCVAdI1RGtgeF5dDb0HcU//3
-	 OmyNjMJFT8SYwI+QOSil7dgmohSSso9ecudcmBt8NrAugKMeqFR4JuFnBq/3wwcLtJcJ6
-	 cSE/hAzSK8aQbUmegy49804FiqFu8XSoCY1o7KiQ/pGoZMIxibN1ia/YdF/K5eKcvjg==
+	t=1797418843;
+	b=5teumZMXQ49dS2vjkMFBSMFA2GdxZvD43VuxRz2jxTjAeFFrdBeS01qdRbfxK8t5XSGZ
+	 JmWHl3y+VV4ix/aF3WHncwPkUXLEV0ObF1pvsSas1n0LOWhr1fVt91hOxtzmYXV/CmVuM
+	 IaNCgQa28RqqM6KPiLZcXbyOxLTH8DHOYNOX5jRZy5Nd/An+CFsw76y13u1LjSFJMHYjK
+	 t6ILEXfZwXjLNmpWdYTj/4At33yw15vRnwvJJ8OZUewTaam6U4YUdBcg35ojqLmedWU+Z
+	 mGC9Lu52ISW0dmYUX+h1jyPFST9Z+UZWlpSeybmYm/u92S+g9GW9ZiIbE+ORQ4KjZ3Q==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1797418839;
+	a=rsa-sha256; c=relaxed/relaxed; t=1797418843;
 	h=DMARC-Filter:DKIM-Signature:Received:From:To:Subject:Date:Message-ID:
 	 X-Mailer:In-Reply-To:References:MIME-Version:
 	 Content-Transfer-Encoding:X-Rspam-Score:X-Rspam-Report;
-	bh=frZpNRo/3itqzGGcPlTgC+UnDnz72RB8bYSOKznHujQ=;
-	b=x2atXfSOsmekmzMsHKMxduu4ZYOGyjDc2CrJZlOhS2HFtNZAbsnfOmKkg2vbEHtGxc0r
-	 NHiNkEMHnOs5buyS+c43KFEFyHowaXdwaGf6z4h+ud3s56EEzxtT++e6OSyJ+PSWlBHWS
-	 Jnf05NeVSuPD7D1vByFKIgq9S35Q1zOy/snQzXQyxxvBUJf9bxUdulYZQo2V/13xywOA7
-	 ZGTTmCWCO9IdsJ9cok+/LQUGNW3JRE55Zr+2PTs397g5uGbMBoCCN+kkI6z3Nhezy9j2V
-	 l5MfQyLJlFTKwOljIw2wKZS17gL60CcuV+Kpy7JOeeFNjEe9jTZrq/AlP1Qhy7oyQ+A==
+	bh=Z/yUdralwqBMnPN53LXBEMGFt/0kXHm3hLRFhnzPkts=;
+	b=EM0JOKG6pEsEJMqpuVmO1UvCKiLTL/wAuX1PIuVCt6QduHPUOSGPsnV3fmQAxhZnI6Nb
+	 djQWR0ciBVtq1mqpy6Myw+4FKSPLtrPjRMViiMTA9uUrQVPCqT4q8mZeGnorq4EsVeAa/
+	 QLg2H5TZQojG4b4UhRhRjGQ387oy6RmOgMdU6mwRnMBscRCZGo4Gf2mT5HTph2cJ1gJHZ
+	 7oPbr5p+0PeUTaJ8Zw49r7AHEi6ZbGUKGN3C5f24Fc1vfuK3k20iC2nL76r5LopwU+OBX
+	 lMcLpResPtCeafPD5ilLAMq3iqMNUxIrCLF/GljSwGT704Du1RARWJ0X0QAFm80+pSg==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=fail header.from=jolla.com;
 	spf=pass smtp.mailfrom=kapsi.fi;
-	dkim=pass header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b="b+R/mvGi";
+	dkim=pass header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b="dl/l0W5d";
 	arc=none smtp.remote-ip=91.232.154.24
 Received: from mail.kapsi.fi (mail-auth.kapsi.fi [91.232.154.24])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange ECDHE (prime256v1) server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 30A6D606A321
-	for <connman@lists.linux.dev>; Wed, 16 Dec 2026 11:00:38 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 30A6D606A321
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 5871C606A331
+	for <connman@lists.linux.dev>; Wed, 16 Dec 2026 11:00:43 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 5871C606A331
 Authentication-Results: smtp.subspace.kernel.org; dmarc=fail (p=none dis=none) header.from=jolla.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=kapsi.fi
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b=b+R/mvGi
+	dkim=pass (2048-bit key) header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b=dl/l0W5d
 DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed; d=kapsi.fi;
 	s=20161220; h=Content-Transfer-Encoding:MIME-Version:References:In-Reply-To:
 	Message-ID:Date:Subject:To:From:Sender:Reply-To:Cc:Content-Type:Content-ID:
 	Content-Description:Resent-Date:Resent-From:Resent-Sender:Resent-To:Resent-Cc
 	:Resent-Message-ID:List-Id:List-Help:List-Unsubscribe:List-Subscribe:
 	List-Post:List-Owner:List-Archive;
-	bh=frZpNRo/3itqzGGcPlTgC+UnDnz72RB8bYSOKznHujQ=; b=b+R/mvGi/Pcn8tqCxYS1c/O/vo
-	6fHUIteeGmRsPWVzSR2te97n27i3bV/iWqemlgLKt9rQU4CpoUjxGLziCTVxEnQYO5C7/Mu0N9viR
-	CysNbnfslpYkYRkc2FwFXAGA6og85FnlKQYod2HQAGfM90m2XmW+O2EhW7pN8LecoNA6MmnGE+aIm
-	LOVVsjhDe7apVUDpf1NPCKNOlV3W6nsodZ4Mk7Zb2T27nMaZ/KFqqGTHYr/gVa9fMjLdAWVlFbkCI
-	VsUBB6+fvQ6tqryD0oRuhlq8EnjHULfUVtqumSoV/bYO8TGuPk5VwlwMJftUnN/6f3Enudo6rrfkH
-	Cu6ZEJig==;
+	bh=Z/yUdralwqBMnPN53LXBEMGFt/0kXHm3hLRFhnzPkts=; b=dl/l0W5dsJDtA7Be1co9ZxvCup
+	280jaULbzLfgbO47oeg4kbRlsvzo/2fJahLjX95bW1dJ1Mur1uCgoDZouKmeXOfzJ0CQy/UpLP2UR
+	KeI1EcpEJRE5vT9mdvcqgtdJ/VGEKTuXc6RQgjtm+73meg9Yxq5tjMY5xKoesK9SMz/w/8b8yAodz
+	ScDDtVnNe/UMtKOBX5bJLlsIR5X6YeUeFCaZNGaQzQjPKPAubjB7ypcsl8yC50/a2kiqYd5mZcMZa
+	mHgqfd7QOnR2w9Lnj4f+1ZPOTqX4GvD2oBdVmYz4WFhjV02S0euNxFBkM/Ygwi/DTFAZ+1GO4yo1b
+	/4hOXafw==;
 Received: from [2a10:a5c0:37:6500:92b5:fdaa:cfcb:1d21] (helo=jl-x230.local)
 	by mail.kapsi.fi with esmtpsa (Exim 4.98.2)
 	(envelope-from <jussi.laakkonen@jolla.com>)
-		id 1xdmkL-0000000BFTK-0wkA
+		id 1xdmkP-0000000BFTK-1xDA
 	for connman@lists.linux.dev;
-	Wed, 16 Dec 2026 13:00:37 +0200
+	Wed, 16 Dec 2026 13:00:41 +0200
 From: Jussi Laakkonen <jussi.laakkonen@jolla.com>
 To: connman@lists.linux.dev
-Subject: [PATCH 07/41] service: Implement service unload and load functionality for multi-user
-Date: Wed, 16 Dec 2026 12:58:39 +0200
-Message-ID: <20261216105953.1634433-8-jussi.laakkonen@jolla.com>
+Subject: [PATCH 08/41] technology: Add pre and post setup functions for user change
+Date: Wed, 16 Dec 2026 12:58:40 +0200
+Message-ID: <20261216105953.1634433-9-jussi.laakkonen@jolla.com>
 X-Mailer: git-send-email 2.47.3
 In-Reply-To: <20261216105953.1634433-1-jussi.laakkonen@jolla.com>
 References: <20261216105953.1634433-1-jussi.laakkonen@jolla.com>
@@ -71,16 +71,15 @@ MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
 X-Rspam-Score: -1.6 (-)
 X-Rspam-Report: Action: no action
- Symbol: TEXT_WORDS_TRUNCATED(0.00)
+ Symbol: RCVD_TLS_ALL(0.00)
  Symbol: FROM_HAS_DN(0.00)
  Symbol: FROM_EQ_ENVFROM(0.00)
- Symbol: RCVD_TLS_ALL(0.00)
  Symbol: MID_CONTAINS_FROM(1.00)
  Symbol: LOCAL_OUTBOUND(0.00)
  Symbol: TO_DN_NONE(0.00)
  Symbol: TO_MATCH_ENVRCPT_ALL(0.00)
  Symbol: MIME_GOOD(-0.10)
- Symbol: BAYES_HAM(-2.99)
+ Symbol: BAYES_HAM(-3.00)
  Symbol: RCVD_VIA_SMTP_AUTH(0.00)
  Symbol: ARC_NA(0.00)
  Symbol: ASN(0.00)
@@ -89,16 +88,15 @@ X-Rspam-Report: Action: no action
  Symbol: RCPT_COUNT_ONE(0.00)
  Symbol: KAPSI_OUTBOUND(0.00)
  Symbol: R_MISSING_CHARSET(0.50)
- X-Symbol: TEXT_WORDS_TRUNCATED(0.00); A text part has more words than are processed [sampled=1]
+ X-Symbol: RCVD_TLS_ALL(0.00); All hops used encrypted transports
  X-Symbol: FROM_HAS_DN(0.00); From header has a display name
  X-Symbol: FROM_EQ_ENVFROM(0.00); From address is the same as the envelope
- X-Symbol: RCVD_TLS_ALL(0.00); All hops used encrypted transports
  X-Symbol: MID_CONTAINS_FROM(1.00); Message-ID contains From address
  X-Symbol: LOCAL_OUTBOUND(0.00); Mail from local to external domain
  X-Symbol: TO_DN_NONE(0.00); None of the recipients have display names
  X-Symbol: TO_MATCH_ENVRCPT_ALL(0.00); All of the recipients match the envelope
  X-Symbol: MIME_GOOD(-0.10); Known content-type [text/plain]
- X-Symbol: BAYES_HAM(-2.99); Message probably ham, probability:  [99.94%]
+ X-Symbol: BAYES_HAM(-3.00); Message probably ham, probability:  [99.99%]
  X-Symbol: RCVD_VIA_SMTP_AUTH(0.00); Authenticated hand-off was seen in Received headers
  X-Symbol: ARC_NA(0.00); ARC signature absent
  X-Symbol: ASN(0.00) [asn:202246, ipnet:2a10:a5c0::/36, country:FI]
@@ -107,313 +105,265 @@ X-Rspam-Report: Action: no action
  X-Symbol: RCPT_COUNT_ONE(0.00); One recipient [1]
  X-Symbol: KAPSI_OUTBOUND(0.00); Sent by a member with SMTP AUTH; the sending host is not judged
  X-Symbol: R_MISSING_CHARSET(0.50); Charset header is missing
- Message-ID: 20261216105953.1634433-8-jussi.laakkonen@jolla.com
+ Message-ID: 20261216105953.1634433-9-jussi.laakkonen@jolla.com
  X-Milter-Del: X-Spam
 
-Implement __connman_service_unload_services() for removing services from
-use and __connman_service_load_services() for triggering and adding
-load_wifi_services() to main loop for loading services. In this case
-services are loaded immediately without timeout, different from
-initialization of service.c.
+When doing preparation setup all technologies in use will be disabled.
+All pending scans are disabled, by device and to make sure that each
+reply is sent __connman_technology_scan_stopped() is called in addition.
+Offline mode is not changed and does not affect the preparation setup.
 
-Unload also the VPN services when changing user in multiuser
-environment. This is to cover situations when the user change from vpnd
-hasn't yet signaled about removed VPNs.
+When doing post setup the offline mode is read from the new settings
+file. Next each technology is updated based on its "Enable" value in the
+settings file. If the technology is to be enabled but ConnMan is in
+offline mode enabling of the technology is skipped and enable persistent
+is set to enable restoring the technology when leaving offline mode. To
+ensure that overrides are not set the offline mode is set first if it is
+disabled and currently in offline mode.
 
-Always send a reply from GetProperties. This may not be reached but
-returning NULL and leaving the pending call awaiting will make D-Bus
-daemon unhappy as the default maximum amount of pending call replies
-is limited.
-
-Unloading of the services is done as the last step before the user paths
-are changed when changing user. After unloading the services the changes
-must be immediatelly sent (signaled).
-
-This is required because if there are identical services used (e.g. two
-different users use the same WiFi network) then the delayed change signal
-can contain same identifier in both changed and removed lists. This would
-otherwise cause confusion in other components relying on these changed
-signals.
-
-Add a new boolean "removing" for service struct to indicate that this
-service is being removed. Trigger it on in __connman_service_remove()
-before disconnect is being attempted to avoid the IPv6 connection
-getting re-attempted for online state if it happens to be in ready state
-whereas the IPv4, already disconnected, is in online state when removing
-a service.
-
-In this case the service would be re-added by service_save() called in
-service_indicate_state() as the combined state of disconnect + ready =
-ready. As an result, the service file is saved and user cannot get rid
-of this service. The changes made here address a deficiency in the
-service state machine.
-
-The boolean is not yet propagated upwards to D-Bus nor it is notified to
-any other notifier register component. It is meant to be internal only
-and when the service is still being kept as the network is present this
-boolean is reverted back to "false", the default.
+According to __connman_technology_add_device() the power indication is
+not done if a non-rfkill device is simply enabled.
+__connman_technology_enabled() will trigger the change. This is added to
+technology_affect_devices() functionality to ensure that proper power
+indication is done when device reports that it is already enabled.
 ---
- src/service.c | 198 +++++++++++++++++++++++++++++++++++++++++++++++++-
- 1 file changed, 197 insertions(+), 1 deletion(-)
+ src/technology.c | 201 ++++++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 200 insertions(+), 1 deletion(-)
 
-diff --git a/src/service.c b/src/service.c
-index ae86db45..97d17c6b 100644
---- a/src/service.c
-+++ b/src/service.c
-@@ -224,6 +224,7 @@ struct connman_service {
- 	bool hidden_service;
- 	char *config_file;
- 	char *config_entry;
-+	bool removing;
- };
+diff --git a/src/technology.c b/src/technology.c
+index 56c93bc9..619603d3 100644
+--- a/src/technology.c
++++ b/src/technology.c
+@@ -3,6 +3,7 @@
+  *  Connection Manager
+  *
+  *  Copyright (C) 2007-2013  Intel Corporation. All rights reserved.
++ *  Copyright (C) 2014-2020  Jolla Ltd. All rights reserved.
+  *
+  *  This program is free software; you can redistribute it and/or modify
+  *  it under the terms of the GNU General Public License version 2 as
+@@ -716,6 +717,11 @@ static int technology_affect_devices(struct connman_technology *technology,
+ 		else
+ 			err_dev = __connman_device_disable(device);
  
- static bool allow_property_changed(struct connman_service *service);
-@@ -4500,6 +4501,14 @@ bool connman_service_set_autoconnect(struct connman_service *service,
- 	return true;
- }
- 
-+static void service_set_removing(struct connman_service *service,
-+							bool removing)
-+{
-+	const bool newval = removing ? true : false;
-+	if (service->removing != newval)
-+		service->removing = newval;
-+}
++		if (!technology->rfkill_driven) {
++			if (enable_device && err_dev == -EALREADY)
++				__connman_technology_enabled(technology->type);
++		}
 +
- static void append_security(DBusMessageIter *iter, void *user_data)
- {
- 	struct connman_service *service = user_data;
-@@ -6071,7 +6080,7 @@ static DBusMessage *get_properties(DBusConnection *conn,
- 
- 	reply = dbus_message_new_method_return(msg);
- 	if (!reply)
--		return NULL;
-+		return __connman_error_failed(msg, ENOMEM);
- 
- 	dbus_message_iter_init_append(reply, &array);
- 
-@@ -7434,6 +7443,27 @@ bool __connman_service_remove(struct connman_service *service)
- 	if (!service->favorite && !is_idle(service->state))
- 		return false;
- 
-+	/*
-+	 * We don't want the service files to stay around forever unless the
-+	 * service file belongs to a VPN connection, or it is a new service.
-+	 *
-+	 * The VPN connection specific configuration files contain autoconnect
-+	 * and split routing information that should be kept between connman
-+	 * restarts. Otherwise autoconnect for VPNs cannot operate. The VPN
-+	 * connection service file is removed when vpnd removes the connection.
-+	 * It should not be removed here.
-+	 */
-+	if (service->type != CONNMAN_SERVICE_TYPE_VPN &&
-+							!service->new_service) {
-+		__connman_storage_remove_service(service->identifier);
-+
-+		/*
-+		 * Prevent other IP family type from propagating in state
-+		 * machine after one is disconnected during removal.
-+		 */
-+		service_set_removing(service, true);
-+	}
-+
- 	__connman_service_disconnect(service);
- 	if (service->network)
- 		__connman_network_forget(service->network);
-@@ -9316,6 +9346,13 @@ static int service_indicate_state(struct connman_service *service)
- 		break;
- 
- 	case CONNMAN_SERVICE_STATE_READY:
-+		/*
-+		 * If the service is being removed and when the other IP type
-+		 * is in ready state (most likely IPv6)
-+		 */
-+		if (service->removing)
-+			break;
-+
- 		clear_error(service);
- 
- 		if (service->new_service &&
-@@ -9438,6 +9475,13 @@ notifier:
- 		__connman_notifier_disconnect(service->type);
+ 		if (err_dev < 0 && err_dev != -EALREADY)
+ 			err = err_dev;
  	}
+@@ -813,8 +819,10 @@ static int technology_enable(struct connman_technology *technology)
+ 					technology->tethering)
+ 		set_tethering(technology, true);
  
-+	/*
-+	 * If the service is being removed and is either ready or online skip
-+	 * any remaining actions.
-+	 */
-+	if (is_connected(new_state) && service->removing)
-+		return 0;
-+
- 	if (is_online(new_state)) {
- 		__connman_notifier_enter_online(service->type);
- 		DEFAULT_CHANGED();
-@@ -10181,6 +10225,104 @@ static struct connman_service *service_get(const char *identifier)
- 	return service;
+-	if (technology->rfkill_driven)
++	if (technology->rfkill_driven) {
+ 		err = __connman_rfkill_block(technology->type, false);
++		DBG("rfkill err %d/%s", -err, strerror(-err));
++	}
+ 
+ 	err_dev = technology_affect_devices(technology, true);
+ 
+@@ -1713,6 +1721,197 @@ void __connman_technology_set_connected(enum connman_service_type type,
+ 			DBUS_TYPE_BOOLEAN, &val);
  }
  
-+/* Deduce the security type from the service identifier */
-+static enum connman_service_security security_from_ident(const char *ident)
++bool __connman_technology_disable_all()
 +{
-+	const char *str = NULL;
-+
-+	if (ident) {
-+		const char *sep = strrchr(ident, '_');
-+
-+		if (sep) {
-+			str = sep + 1;
-+		}
-+	}
-+
-+	return __connman_service_string2security(str);
-+}
-+
-+static inline char *service_path(const char *ident)
-+{
-+	return g_strconcat(CONNMAN_PATH, "/service/", ident, NULL);
-+}
-+
-+static struct connman_service *service_create_from_ident(
-+						enum connman_service_type type,
-+						const char *ident)
-+{
-+	struct connman_service *service = connman_service_create();
-+
-+	service->identifier = g_strdup(ident);
-+	service->path = service_path(ident);
-+	service->type = type;
-+	service->security = security_from_ident(ident);
-+	stats_init(service);
-+	return service;
-+}
-+
-+static void service_initialize_loaded(struct connman_service *service)
-+{
-+	/* Autoconnect is confused by the UNKNOWN state */
-+	service->state = service->state_ipv4 = service->state_ipv6 =
-+						CONNMAN_SERVICE_STATE_IDLE;
-+
-+	g_hash_table_replace(service_hash, service->identifier, service);
-+	service_list = g_list_insert_sorted(service_list,
-+			connman_service_ref(service), service_compare);
-+
-+	connman_service_create_ip4config(service, -1);
-+	connman_service_create_ip6config(service, -1);
-+
-+	/* Register only the interface as the service is loaded before. */
-+	g_dbus_register_interface(connection, service->path,
-+				CONNMAN_SERVICE_INTERFACE, service_methods,
-+				service_signals, NULL, service, NULL);
-+}
-+
-+static void load_wifi_service(const char *ident)
-+{
-+	struct connman_service *service = service_create_from_ident(
-+					CONNMAN_SERVICE_TYPE_WIFI, ident);
-+
-+	if (service_load(service) == 0) {
-+		DBG("service %p path %s", service, service->path);
-+		service_initialize_loaded(service);
-+		// TODO: check if this can be dropped, also the ref() from above
-+		connman_service_unref(service);
-+	} else {
-+		service_free(service);
-+	}
-+}
-+
-+static gboolean load_wifi_services(gpointer unused)
-+{
-+	char **services = connman_storage_get_services();
-+
-+	if (services) {
-+		int i;
-+
-+		for (i = 0; services[i]; i++) {
-+			const char *ident = services[i];
-+			const enum connman_service_type type =
-+				__connman_service_string2type(ident);
-+
-+			DBG("service %d:%s", i, services[i]);
-+
-+			if (type == CONNMAN_SERVICE_TYPE_WIFI &&
-+					!g_hash_table_contains(service_hash,
-+								ident))
-+				load_wifi_service(ident);
-+			else if (g_hash_table_contains(service_hash, ident))
-+				DBG("is in hash table, not loaded");
-+		}
-+
-+		g_strfreev(services);
-+		SERVICE_LIST_SORT();
-+	}
-+
-+	return G_SOURCE_REMOVE;
-+}
-+
- static int service_register(struct connman_service *service)
- {
- 	DBG("service %p", service);
-@@ -11014,6 +11156,60 @@ static struct connman_agent_driver agent_driver = {
- 	.context_unref	= agent_context_unref,
- };
- 
-+/* This is used as a callback for user change unload services. */
-+void __connman_service_unload_services(gchar **services, int len)
-+{
-+	struct connman_service *service;
-+	int i;
-+
-+	DBG("services %d/%p", len, services);
-+
-+	if (!services)
-+		return;
-+
-+	for (i = 0; i < len && services[i]; i++) {
-+		DBG("service %d:%s", i, services[i]);
-+
-+		service = connman_service_lookup_from_identifier(services[i]);
-+		if (!service) {
-+			DBG("no service for %s", services[i]);
-+			continue;
-+		}
-+
-+		switch (connman_service_get_type(service)) {
-+		case CONNMAN_SERVICE_TYPE_WIFI:
-+			if (service->network)
-+				__connman_service_remove_from_network(
-+							service->network);
-+			break;
-+		case CONNMAN_SERVICE_TYPE_VPN:
-+			break;
-+		default:
-+			DBG("skip non WiFi/VPN %p/%s", service,
-+						service->identifier);
-+			continue;
-+		}
-+
-+		if (!__connman_service_remove(service))
-+			connman_warn("cannot unload service %s", services[i]);
-+	}
++	GSList *list;
++	GSList *devlist;
++	GKeyFile *keyfile;
++	int err;
 +
 +	/*
-+	 * Immediately inform about the service changes. If there were
-+	 * services removed the services_notify->id is set.
++	 * If there is no keyfile present then none of the technologies are
++	 * enabled. Disabling of the technologies is skipped as all should be
++	 * off.
 +	 */
-+	if (services_notify->id != 0) {
-+		g_source_remove(services_notify->id);
-+		services_notify->id = 0;
-+		service_send_changed(NULL);
++	keyfile = __connman_storage_load_global();
++	if (!keyfile) {
++		DBG("no keyfile found, all devices should be off.");
++		return false;
 +	}
++
++	for (list = technology_list; list; list = list->next) {
++		struct connman_technology *technology = list->data;
++
++		if (!technology->enabled)
++			continue;
++
++		DBG("disabling enabled technology %p/%s", technology,
++					get_name(technology->type));
++
++		for (devlist = technology->device_list; devlist;
++						devlist = devlist->next) {
++			struct connman_device *device = devlist->data;
++
++			if (!connman_device_get_scanning(device,
++						technology->type))
++				continue;
++
++			err = connman_device_set_scanning(device,
++						technology->type, false);
++			if (err)
++				DBG("failed to stop scan: %s",
++							strerror(-err));
++		}
++
++		/* To make sure that all scan requests are replied */
++		reply_scan_pending(technology, -ECANCELED);
++
++		err = technology_disable(technology);
++		if (!err) {
++			if (technology_disabled(technology))
++				DBG("tech %p already powered off", technology);
++		}
++
++		if (err != -EBUSY)
++			technology->enable_persistent = false;
++
++		DBG("result %s", err ? strerror(-err) : "ok");
++	}
++
++	g_key_file_unref(keyfile);
++
++	return true;
 +}
 +
-+void __connman_service_load_services(void)
++bool __connman_technology_enable_from_config()
 +{
-+	load_wifi_services(NULL);
++	GSList *list;
++	GKeyFile *keyfile;
++	GError *error = NULL;
++	const char *identifier;
++	bool offlinemode = false;
++	bool value;
++	int err;
++
++	keyfile = __connman_storage_load_global();
++	if (!keyfile) {
++		connman_warn("No global settings found, all techs are off.");
++		return false;
++	}
++
++	offlinemode = g_key_file_get_boolean(keyfile, "global",
++				"OfflineMode", &error);
++	if (error) {
++		offlinemode = false;
++		g_clear_error(&error);
++	}
++
++	DBG("offlinemode %s", offlinemode ? "true" : "false");
++
++	/*
++	 * If new mode is online but in offline mode, set new mode to
++	 * avoid setting offline override without actual need when a
++	 * technology is enabled.
++	 */
++	if (!offlinemode && global_offlinemode) {
++		DBG("in offline mode, set to online");
++		__connman_technology_set_offlinemode(offlinemode);
++	}
++
++	for (list = technology_list; list; list = list->next) {
++		struct connman_technology *technology = list->data;
++
++		identifier = get_name(technology->type);
++		if (!identifier)
++			continue;
++
++		value = g_key_file_get_boolean(keyfile, identifier,
++					"Enable", &error);
++		if (error) {
++			value = false;
++			g_clear_error(&error);
++		}
++
++		if (technology->rfkill_driven && technology->hardblocked) {
++			DBG("technology %p/%s hardblocked, not set as %s",
++					technology, get_name(technology->type),
++					value ? "enabled" : "disabled");
++			technology_save(technology);
++			continue;
++		}
++
++		DBG("technology %p/%s set as %s", technology,
++					get_name(technology->type),
++					value ? "enabled" : "disabled");
++
++		if (!value) {
++			if (!technology->enabled) {
++				DBG("tech %p/%s already disabled", technology,
++						get_name(technology->type));
++				continue;
++			}
++
++			err = technology_disable(technology);
++			if (!err) {
++				if (technology_disabled(technology))
++					DBG("tech %p already powered off",
++								technology);
++			}
++
++			DBG("tech %p/%s enabled set as disabled, result %s",
++						technology,
++						get_name(technology->type),
++						err ? strerror(-err) : "ok");
++		} else {
++			/*
++			 * Don't enable in offline mode but set
++			 * enable_persistent to make sure tech is enabled
++			 * when leaving offline mode.
++			*/
++			if (offlinemode) {
++				DBG("tech %p/%s not enabled in offlinemode",
++						technology,
++						get_name(technology->type));
++
++				technology->enable_persistent = value;
++
++				continue;
++			}
++
++			if (technology->enabled) {
++				DBG("tech %p/%s already enabled", technology,
++						get_name(technology->type));
++				continue;
++			}
++
++			err = technology_enable(technology);
++			if (!err) {
++				if (__connman_technology_enabled(
++							technology->type))
++					DBG("tech %p already powered on",
++								technology);
++			}
++
++			DBG("tech %p/%s disabled set as enabled, result %s",
++						technology,
++						get_name(technology->type),
++						err ? strerror(-err) : "ok");
++		}
++
++		if (err != -EBUSY)
++			technology->enable_persistent = value;
++
++		technology_save(technology);
++	}
++
++	DBG("setting offline mode %s", offlinemode ? "true" : "false");
++	__connman_technology_set_offlinemode(offlinemode);
++
++	g_key_file_unref(keyfile);
++
++	return true;
 +}
 +
- int __connman_service_init(void)
- {
- 	int err;
+ static bool technology_apply_rfkill_change(struct connman_technology *technology,
+ 						bool softblock,
+ 						bool hardblock,
 -- 
 2.47.3
 
