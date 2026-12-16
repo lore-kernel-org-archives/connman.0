@@ -1,61 +1,61 @@
 Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=91.232.154.24
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
 	t=1797418890;
-	b=lM7C63FIAYMY7p+uMAhpAjusxVihfr82xkRv7+ZPHYFNO/UlOdiB/JxWggfAeDK3Tmk9
-	 8e3EXvL9Y5DyzegjkFJttVDQr14wUmCRHPs3ntYsMl9QbzdU+O1wLWx/Zzz8n5xePBDLg
-	 +h0n4irCEwJzZNmi+qD2y76v1qYgArxh25QViYQV+GvBOIO2rHWsLJRy5+Wg15/3vHIys
-	 rG4SIx0QV/B/kSlrWSsWg3MyaFpb37CEJFII6CiBVdGQa3ZfoAuWDy/eBqI6IaRzRcQzX
-	 19FGVXRaDSqnP814iX7WzYBA8SrnvhwmPH8cbDSOJqc5MJjKbSggktl2D7RlBFm06tw==
+	b=xxUYpvui1hPaiAOsZaehMIHbAbcSc6BXSES0IUkOtp7qELjgTBuP7pNRf8IHOLWFXrPv
+	 T94ZlbXtwHPasTyIWzBN2uMdbO1im0ISMV6cmhQLADxHeyu8qh/IpDr/cQj76O7tIMHt5
+	 wmEl1PEgw/Dy6iU7FTY0fDOCmDmg0NwUd4yTcLfuMRlSUZ1nLUQ+NhICXAe0k7Pr30U55
+	 e38IVGHA5L7LtDELEhlUDfng2gBdL5CyEMNmiOQ9qqmlaHiNusNMol2Yek020s+rVdj1P
+	 zrKI7pPb6XSnHVCw+Ehzan/cPD5FR3KH7qOChIEoTI3AR77NkHXlzf4uIDMLL1auz+g==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
 	a=rsa-sha256; c=relaxed/relaxed; t=1797418890;
 	h=DMARC-Filter:DKIM-Signature:Received:From:To:Subject:Date:Message-ID:
 	 X-Mailer:In-Reply-To:References:MIME-Version:
 	 Content-Transfer-Encoding:X-Rspam-Score:X-Rspam-Report;
-	bh=l1Byw11q9S63PjAivSrUL538fxHsamzGCl1mQx80eZQ=;
-	b=vDZ4mgc7A5YhGhCUhqpSaO3pTVvN8aCeQsl8uc4YfwkrqexYf3NEdA6DaRKi8p/e9mVH
-	 yGuw3Zbkz7JNsR5KCpkPSk7YzHLNUxRabu4DrWAcNaOD6r7sfx9VvmjD5SOVVYbooudEL
-	 XQIU7lT9PZCLfpOcnNoWXaDvBDXNWshjcij/EF7sDdn4opK0ev1ajLjzQk3J+Vi2bdqKY
-	 gsuGa2VczX0TtS2lXzEqmLVRoUSgfs9+aHEsfCmSxR714EjfbYT0EcJ8+f40u6hvcJ0VS
-	 tGweplFUzsuxf/dCGDLsITEwoBdgdvJyLEXG6rLjLUE9xKt+9FD5IIYca71obZTdpKg==
+	bh=Ot2WV5JY+3XVjJZZzhK/UiQGb/dly+qhp9fqWT73qqQ=;
+	b=dUDBaNI8UaAlgwlNF7oAl/bHz99bUyfzuqWMcob/1Qh/bgRR1rmU5jgPsaiUFIruH2Yb
+	 Vvwp/Xig04Ncnrd0ga5g81clsi1r5ljOgxyCdoZTBVUT6D63JZ22LoZcooSbzmuKyQ0/v
+	 r+NbIHTFyoCxlbBA/m++tAlqocV2cbYPHaCrbth/45eNrDG6wBBnA/eRYWaDDsDfs5PX0
+	 IMyYAwhCdEz1dQ96U+4mNrE/yz4BOSVpnmyxbIzA47IWBfjrbNXWqDKweje4fdWEzXp3a
+	 FIrBes78YagbGQ2IjB9w3kDOGDCy+rjgVzHnqiptBjR4ChVPo4SWOZ9l51FpvKSGCDA==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=fail header.from=jolla.com;
 	spf=pass smtp.mailfrom=kapsi.fi;
-	dkim=pass header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b="CW/K3TwM";
+	dkim=pass header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b=Gd3wlYye;
 	arc=none smtp.remote-ip=91.232.154.24
 Received: from mail.kapsi.fi (mail-auth.kapsi.fi [91.232.154.24])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange ECDHE (prime256v1) server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 16477606A31F
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 45159606A320
 	for <connman@lists.linux.dev>; Wed, 16 Dec 2026 11:01:30 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 16477606A31F
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 45159606A320
 Authentication-Results: smtp.subspace.kernel.org; dmarc=fail (p=none dis=none) header.from=jolla.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=kapsi.fi
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b=CW/K3TwM
+	dkim=pass (2048-bit key) header.d=kapsi.fi header.i=@kapsi.fi header.a=rsa-sha256 header.s=20161220 header.b=Gd3wlYye
 DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed; d=kapsi.fi;
 	s=20161220; h=Content-Transfer-Encoding:MIME-Version:References:In-Reply-To:
 	Message-ID:Date:Subject:To:From:Sender:Reply-To:Cc:Content-Type:Content-ID:
 	Content-Description:Resent-Date:Resent-From:Resent-Sender:Resent-To:Resent-Cc
 	:Resent-Message-ID:List-Id:List-Help:List-Unsubscribe:List-Subscribe:
 	List-Post:List-Owner:List-Archive;
-	bh=l1Byw11q9S63PjAivSrUL538fxHsamzGCl1mQx80eZQ=; b=CW/K3TwM3cmQ65DIxHCjSWfZQr
-	b9dYzM+y0PXY15h3fBEUuZ0UYfeToeplrNVd8i5Trsx0/Qz6saub5hNvao5aae2V3tCxcG7l3QSsZ
-	vi0MwDzTqsOSG5F4A2wmrc4uFP9QalGXZhpmhcFyOFo3Q7o6mckou6qmU9m1LyHWZaRAlIumf0lm6
-	fh3MGN35VkmL41PKwYMVAqaVLwBIYq5mzW1X2Mi/asYIXbCCPTBh8HxSfAKE7uDUYv0wg9EP1NPJE
-	+MsbEVIM/nCyT+7/uF0i0HfkXLWJuFA7EivBCryip7YKXFub5q3uMxt3+1Birniwk5QwWRU4ZhFD5
-	TiVgF+JA==;
+	bh=Ot2WV5JY+3XVjJZZzhK/UiQGb/dly+qhp9fqWT73qqQ=; b=Gd3wlYye9JSQRPT9pubd6RD8gC
+	/77zRGmP3QZaAMJLa71NWvjRDtJud9zEXJvShIzUW9g6VwuGgzh3uh34Z9DLZaVub+WG8uKnI6sqN
+	FNuFBU7XpFzZ4Oj3wBG8WPCu8CGK0FuDfL5v2wtrTzU358saHP3p4VVGM/92Vwm1hZGyIgWt19u6Z
+	uFdrMSOMuA6IqUgnT0d+GZ+cE+Rdddq7PVTP1u0kmDP+uJd6nOoNqUoogn2p6IGEAaql5m392jubU
+	V7j0zuotuFthDkmyrxOd/6Px3vSuLMX9tksBpThDULxxe2kfl20rwEisV4dUKqUY6Sk3cnAaGLSjU
+	IOTyjO0A==;
 Received: from [2a10:a5c0:37:6500:92b5:fdaa:cfcb:1d21] (helo=jl-x230.local)
 	by mail.kapsi.fi with esmtpsa (Exim 4.98.2)
 	(envelope-from <jussi.laakkonen@jolla.com>)
-		id 1xdmlE-0000000BFTK-2b1i
+		id 1xdmlA-0000000BFTK-1n5J
 	for connman@lists.linux.dev;
 	Wed, 16 Dec 2026 13:01:28 +0200
 From: Jussi Laakkonen <jussi.laakkonen@jolla.com>
 To: connman@lists.linux.dev
-Subject: [PATCH 22/41] notifier: Add storage uid changed notify functionality
-Date: Wed, 16 Dec 2026 12:58:54 +0200
-Message-ID: <20261216105953.1634433-23-jussi.laakkonen@jolla.com>
+Subject: [PATCH 21/41] config: Use user storagedir in load/read
+Date: Wed, 16 Dec 2026 12:58:53 +0200
+Message-ID: <20261216105953.1634433-22-jussi.laakkonen@jolla.com>
 X-Mailer: git-send-email 2.47.3
 In-Reply-To: <20261216105953.1634433-1-jussi.laakkonen@jolla.com>
 References: <20261216105953.1634433-1-jussi.laakkonen@jolla.com>
@@ -69,7 +69,7 @@ List-Owner: <mailto:connman+owner@lists.linux.dev>
 Precedence: list
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
-X-Rspam-Score: -1.6 (-)
+X-Rspam-Score: -1.5 (-)
 X-Rspam-Report: Action: no action
  Symbol: RCVD_TLS_ALL(0.00)
  Symbol: FROM_HAS_DN(0.00)
@@ -79,7 +79,7 @@ X-Rspam-Report: Action: no action
  Symbol: TO_DN_NONE(0.00)
  Symbol: TO_MATCH_ENVRCPT_ALL(0.00)
  Symbol: MIME_GOOD(-0.10)
- Symbol: BAYES_HAM(-3.00)
+ Symbol: BAYES_HAM(-2.94)
  Symbol: RCVD_VIA_SMTP_AUTH(0.00)
  Symbol: ARC_NA(0.00)
  Symbol: ASN(0.00)
@@ -96,7 +96,7 @@ X-Rspam-Report: Action: no action
  X-Symbol: TO_DN_NONE(0.00); None of the recipients have display names
  X-Symbol: TO_MATCH_ENVRCPT_ALL(0.00); All of the recipients match the envelope
  X-Symbol: MIME_GOOD(-0.10); Known content-type [text/plain]
- X-Symbol: BAYES_HAM(-3.00); Message probably ham, probability:  [100.00%]
+ X-Symbol: BAYES_HAM(-2.94); Message probably ham, probability:  [99.73%]
  X-Symbol: RCVD_VIA_SMTP_AUTH(0.00); Authenticated hand-off was seen in Received headers
  X-Symbol: ARC_NA(0.00); ARC signature absent
  X-Symbol: ASN(0.00) [asn:202246, ipnet:2a10:a5c0::/36, country:FI]
@@ -105,68 +105,37 @@ X-Rspam-Report: Action: no action
  X-Symbol: RCPT_COUNT_ONE(0.00); One recipient [1]
  X-Symbol: KAPSI_OUTBOUND(0.00); Sent by a member with SMTP AUTH; the sending host is not judged
  X-Symbol: R_MISSING_CHARSET(0.50); Charset header is missing
- Message-ID: 20261216105953.1634433-23-jussi.laakkonen@jolla.com
+ Message-ID: 20261216105953.1634433-22-jussi.laakkonen@jolla.com
  X-Milter-Del: X-Spam
 
-Storage does need to inform about user id changes to other components
-using the user change functionality. This enables informing about the
-newly set uid.
 ---
- include/notifier.h |  1 +
- src/connman.h      |  1 +
- src/notifier.c     | 15 +++++++++++++++
- 3 files changed, 17 insertions(+)
+ src/config.c | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
 
-diff --git a/include/notifier.h b/include/notifier.h
-index 9c0909c7..755e8fdc 100644
---- a/include/notifier.h
-+++ b/include/notifier.h
-@@ -55,6 +55,7 @@ struct connman_notifier {
- 	void (*ipconfig_changed) (struct connman_service *service,
- 					struct connman_ipconfig *ipconfig);
- 	void (*idle_state) (bool idle);
-+	void (*storage_uid_changed) (uid_t uid);
- };
+diff --git a/src/config.c b/src/config.c
+index f806a6d3..813853af 100644
+--- a/src/config.c
++++ b/src/config.c
+@@ -867,7 +867,8 @@ static int load_config(struct connman_config *config)
+ 	if (!load_service_from_keyfile(keyfile, config))
+ 		connman_warn("Config file %s/%s.config does not contain any "
+ 			"configuration that can be provisioned!",
+-			STORAGEDIR, config->ident);
++			USER_STORAGEDIR ? USER_STORAGEDIR : STORAGEDIR,
++			config->ident);
  
- int connman_notifier_register(const struct connman_notifier *notifier);
-diff --git a/src/connman.h b/src/connman.h
-index ddde0219..9f607e9d 100644
---- a/src/connman.h
-+++ b/src/connman.h
-@@ -991,6 +991,7 @@ void __connman_notifier_service_state_changed(struct connman_service *service,
- 					enum connman_service_state state);
- void __connman_notifier_ipconfig_changed(struct connman_service *service,
- 					struct connman_ipconfig *ipconfig);
-+void __connman_notifier_storage_uid_changed(uid_t uid);
+ 	g_key_file_unref(keyfile);
  
- bool __connman_notifier_is_connected(void);
- const char *__connman_notifier_get_state(void);
-diff --git a/src/notifier.c b/src/notifier.c
-index a39d54c7..ac65dbc2 100644
---- a/src/notifier.c
-+++ b/src/notifier.c
-@@ -368,6 +368,21 @@ void __connman_notifier_ipconfig_changed(struct connman_service *service,
- 	}
- }
+@@ -919,7 +920,8 @@ static int read_configs(void)
  
-+void __connman_notifier_storage_uid_changed(uid_t uid)
-+{
-+	GSList *l = notifier_list;
-+
-+	while (l) {
-+		GSList *next = l->next;
-+		const struct connman_notifier *notifier = l->data;
-+
-+		if (notifier->storage_uid_changed)
-+			notifier->storage_uid_changed(uid);
-+
-+		l = next;
-+	}
-+}
-+
- int __connman_notifier_init(void)
- {
  	DBG("");
+ 
+-	dir = g_dir_open(STORAGEDIR, 0, NULL);
++	dir = g_dir_open(USER_STORAGEDIR ? USER_STORAGEDIR : STORAGEDIR, 0,
++				NULL);
+ 	if (dir) {
+ 		const gchar *file;
+ 
 -- 
 2.47.3
 
