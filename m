@@ -1,48 +1,78 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=46.105.46.122
-ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1797734030;
-	b=v6wwZUWsvGonKrEttvmqWZxf3v+wZ/ODVrL8h/lNgRyiorKkmidqppplvjaBfoSG9DSH
-	 SRM95pTZL0qQR3vKSG/thv5SggsQ+jNr0DEYK2TWFW3Pekr0XzY3DB5chvDtrpsZDaPe1
-	 oeLq4Fdb5WbjdqSYpr8rElHbvFVHTSRUzcYpIy9UINzUGn4Rc68af4UjA5aJQG9zNMh54
-	 t8cBHmsefhBJIpO2cWLgMwKoxmi+hvaBrMi60bk3tUT8rZr+gO45TeBmJpHkv4Iabam0G
-	 wKB+kleVYJxkZzlxtk04HGX+yPfXI8FOHf/VPjAB0kqm2WzHDx1YITQ7DJvrNqGRUWQ==
-ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1797734030;
-	h=DMARC-Filter:Received:From:To:CC:Subject:Date:Message-ID:X-Mailer:
-	 In-Reply-To:References:MIME-Version:Content-Transfer-Encoding:
-	 Content-Type:X-Originating-IP:X-ClientProxiedBy:x-ovh-tracer-id:
-	 X-VR-SPAMSTATE:X-VR-SPAMSCORE:X-VR-SPAMCAUSE;
-	bh=VR+AYKd597z0NLbuskNXLOQHpaReB4SLYFmGkyRUob4=;
-	b=BFrq1oPZFZRQrYNwYsoHl9VA4Ql4FqL02pOkEE052DLc1LDz3xiwNINmAl9kmGRCL3DT
-	 YKIjw1G6SUcTNf8yBWDRT2RatT7gVjF7ixrQ4ocTx9MeuSwUvctEgZpccsoGNPT3iFS7c
-	 1R8xhUsAfEdzEa/ukBa155PwcEUJVxvgmLmeFkpjOrv7E8euIWVJWmqynmdwSvA/gy1d2
-	 tMLIUfcSJ3qlbfJfIzm7As/C7M7FsATfoo97VX7jFdHDXdz2XRw8Oe5DA0qqAGPSne47A
-	 MPcfyuaVuCjrffgkdS7K6wSaQASIvvv3nFFLxjTCi7nwDyJXV0QX8pDPzPknfJU9a2w==
-ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
-	dmarc=none header.from=samnazarko.co.uk;
-	spf=pass smtp.mailfrom=samnazarko.co.uk;
-	arc=none smtp.remote-ip=46.105.46.122
-Received: from 4.mo23.mail-out.ovh.net (4.mo23.mail-out.ovh.net [46.105.46.122])
+Authentication-Results: smtp.subspace.kernel.org; arc=pass header.oldest-pass=0 smtp.remote-ip=100.103.45.18
+ARC-Seal: i=2; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=pass;
+	t=1797772509;
+	b=ffSte/6bMb01MU53dK4MXul7Y2RvjVNZt6nKN+C4mQpkG3tyZ58nxedX3uRyy1Ai1g0s
+	 1SjE+h8U9txycVXy/wSLiULKKz+71uh0YZ6ecnV5pzk5VFF1U+JLx7XHW1PEoMdxMnATM
+	 M41JLApjbmImwaIz12mZCwbUdMPIE6451mINhkaolObwS+64pSi6mGsuayHrNtfUIpY+j
+	 gzkgDX0UumTftL5EAoIOaJjVcY8MzUVE1NTUWJjeZT3R2rG92cnFVzO3hnHZeXSZultHz
+	 9ubLy71Vxx7tuSpKxPipoTby3mXG/cu0zUafKoANTkYsrT29u1IJDyudlkD18deBLYg==
+ARC-Message-Signature: i=2; d=subspace.kernel.org; s=arc20261015;
+	a=rsa-sha256; c=relaxed/relaxed; t=1797772509;
+	h=Received:DKIM-Signature:Received:From:Date:Subject:MIME-Version:
+	 Content-Type:Message-Id:X-B4-Tracking:X-Change-ID:To:X-Mailer:
+	 X-Developer-Signature:X-Developer-Key:X-Endpoint-Received:
+	 X-Original-From:Reply-To:Content-Transfer-Encoding;
+	bh=kn5OB0oUhClepdfFdpI4Y6tfCKBFs5TNWbkAhff8WOg=;
+	b=nxg9ItETo/Z80/J9ZPcd4pb/xS10E7R3dyXvkcumd4q16OV9JfY7oKi4rnp8CTOUzXoB
+	 48LE7tVgn4HmZI9NM3PmtznfbNFVSYKQdxgahOlUVvJ6xUNrwSYtM5WB6ZckI6ofZqkPM
+	 5wm4waPlzs1qYW1P9lLuRlD7VE6gUvkoyKvmCRmrjKNSZOk1Bu38bdimAVMFaHGXPATJe
+	 O8xUBfvTWP1M9bgfAShnrgE7BqVyblKyriGhr28tMww3fXqXF1BHq4puPZy/FAKnEXmKI
+	 ZZ5Tr6KjEWxmlaZUGL52Qv55XfyA90L1Or19JZx0ka6qQmBrf9TGuxwzybsZbtaSEtQ==
+ARC-Authentication-Results: i=2; smtp.subspace.kernel.org; 
+	dkim=pass header.d=kernel.org header.i=@kernel.org header.a=rsa-sha256 header.s=k20260515 header.b=G7Fwpqx+;
+	arc=pass header.oldest-pass=0 smtp.remote-ip=100.103.45.18
+Received: from smtp.kernel.org (quasi.space.kernel.org [100.103.45.18])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature ECDSA (prime256v1))
+	(No client certificate requested)
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 92A82606A31A
+	for <connman@lists.linux.dev>; Sun, 20 Dec 2026 13:15:09 +0000 (UTC)
+Authentication-Results: smtp.subspace.kernel.org;
+	dkim=pass (2048-bit key) header.d=kernel.org header.i=@kernel.org header.a=rsa-sha256 header.s=k20260515 header.b=G7Fwpqx+
+Authentication-Results: smtp.kernel.org; arc=none smtp.remote-ip=100.80.115.77
+ARC-Seal: i=1; d=kernel.org; s=arc20260519; a=rsa-sha256; cv=none;
+	t=1797772509;
+	b=J2JaM7SOYN0j+58GWrb2W+37HuKw2WOCzktqtKxy+vdTkBXq0WRrr0Wsu5MAgArwRVyc
+	 PdI+eRNzB1f4zpRwTu8ZFxp9YAp5NsGvahm5QchM6ug0AXtt19UU7+LjUha5FH40IXiB/
+	 BzicAutb2WNToNghIa6JWtOO2DMIBQFOTFolzVxoojS0E2PNfwFustXKqXli1pC9v9XFO
+	 pGr21rpEGMo4j776zYAKJ5uojDE3XQ9NvTWMhJUKbvLBcLKIf8eEs88vzAZFybs90L0ED
+	 vnYtmKdZbSLDZ7m9S1KkEsI/w98HbBEB694okTC3YQICOCuiS+tsp7reT9SScUdMXsw==
+ARC-Message-Signature: i=1; d=kernel.org; s=arc20260519; a=rsa-sha256;
+	c=relaxed/relaxed; t=1797772509;
+	h=DKIM-Signature:Received:From:Date:Subject:MIME-Version:Content-Type:
+	 Message-Id:X-B4-Tracking:X-Change-ID:To:X-Mailer:
+	 X-Developer-Signature:X-Developer-Key:X-Endpoint-Received:
+	 X-Original-From:Reply-To:Content-Transfer-Encoding;
+	bh=kn5OB0oUhClepdfFdpI4Y6tfCKBFs5TNWbkAhff8WOg=;
+	b=hjZkEI753oxQjVZEjBNxw79CjcYs0UrByNG+Q4sQui8+MMsAhBau9ccv/3N2t8BYPrw/
+	 TtW5+b1yGWG/SEENk/p9wRMUogbPjgn9/2wmyV/F7ELDiBzS1bbste7urdw+4kZ3S8K0v
+	 kKeryCi8rgRzgfc48vOeh/t5fYv6uefToFULf2aXE7gVzodmINqfuTM95wWP6v0qeIfWG
+	 1mEjWzral39lHHBdXRjU9gPzbYkp4o1CaS402mSQRu70yKOn1e0t6j4dDkuzK/wKC1iM6
+	 21V8AW4zTrH9nG1m2tHB3aqE6thAc+Icbuaezqjm/tazIHJ1FBYjWAZYiNVUj1WXZQQ==
+ARC-Authentication-Results: i=1; smtp.kernel.org; 
+	arc=none smtp.remote-ip=100.80.115.77
+Received: from lkml.kernel.org (nexus.subspace.kernel.org [100.80.115.77])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 61BBA606A325
-	for <connman@lists.linux.dev>; Sun, 20 Dec 2026 02:33:49 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 61BBA606A325
-Authentication-Results: smtp.subspace.kernel.org; dmarc=none (p=none dis=none) header.from=samnazarko.co.uk
-Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=samnazarko.co.uk
-Received: from ex.mail.ovh.net (unknown [10.108.42.159])
-	by mo23.mail-out.ovh.net (Postfix) with SMTP id 4jsQS46YLQz7tB5
-	for <connman@lists.linux.dev>; Sun, 20 Dec 2026 02:33:40 +0000 (UTC)
-From: Sam G Nazarko <email@samnazarko.co.uk>
-To: <connman@lists.linux.dev>
-CC: Sam G Nazarko <email@samnazarko.co.uk>
-Subject: [PATCH 2/3] gdhcp: Randomize the DHCPv4 retransmission delays
-Date: Sun, 20 Dec 2026 02:33:14 +0000
-Message-ID: <20261220023315.8149-3-email@samnazarko.co.uk>
-X-Mailer: git-send-email 2.34.1
-In-Reply-To: <20261220023315.8149-1-email@samnazarko.co.uk>
-References: <20261220023315.8149-1-email@samnazarko.co.uk>
+	by smtp.kernel.org (Postfix) with ESMTPS id B89C71F000D9
+	for <connman@lists.linux.dev>; Sun, 20 Dec 2026 13:15:08 +0000 (UTC)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=kernel.org;
+	s=k20260515; t=1797772509;
+	bh=kn5OB0oUhClepdfFdpI4Y6tfCKBFs5TNWbkAhff8WOg=;
+	h=From:Date:Subject:To:Reply-To;
+	b=G7Fwpqx+kYlNr/oLNVm0WyS4TFdAMZycb0K+s0/p/mTOwoK80oi2eeX6myHMfWJMu
+	 M7HIUXIAL/yb/Dg//z41qzmRRpPv6mlBfS7yb6zcinAI8uuSk1DE35OwtIX0WFIHB9
+	 fWeL1j8RfO4OTMjGPD08XQpsIyW7azMOo692rycABjpil0sn1g6XWNFF43Lp4HNeTN
+	 g0/5y5VhTtKo/0j0csPymY/oNs/4FN+JKYcPmHSymggkcHWcAlwdkgOjgno7vEWkBL
+	 pEnEt2NjNrsLp59RebXTvrlGdaxCvMLbEljlMHPiPOndaI/Sz+CIC6M7eZhpeIpPLo
+	 qcyO3sATUhmtA==
+Received: from nexus.subspace.kernel.org (localhost [IPv6:::1])
+	by lkml.kernel.org (Postfix) with ESMTP id 493B855CB5
+	for <connman@lists.linux.dev>; Sun, 20 Dec 2026 13:15:08 +0000 (UTC)
+From: Oli Z via B4 Relay <devnull+damnms.trustserv.de@kernel.org>
+Date: Sun, 20 Dec 2026 14:15:08 +0100
+Subject: [PATCH] gsupplicant: Allow WPA-EAP-SHA256 for IEEE 802.1X networks
 X-Mailing-List: connman@lists.linux.dev
 List-Id: <connman.lists.linux.dev>
 List-Post: <mailto:connman@lists.linux.dev>
@@ -52,117 +82,62 @@ List-Unsubscribe: <mailto:connman+unsubscribe@lists.linux.dev>
 List-Owner: <mailto:connman+owner@lists.linux.dev>
 Precedence: list
 MIME-Version: 1.0
-Content-Transfer-Encoding: quoted-printable
-Content-Type: text/plain
-X-ClientProxiedBy: CAS11.indiv.local (172.16.1.11) To DAG16EX2.indiv.local
- (172.16.2.162)
-x-ovh-tracer-id: 4504725528495050732
-X-VR-SPAMSTATE: OK
-X-VR-SPAMSCORE: 0
-X-VR-SPAMCAUSE: dmFkZTGoPpIxx9Ffzz8XdMyoIouY0zCSN1PzfbZCZnigSw40BKOsd8MjhPxO80Y5COHf+yIwXuolzg4SgaJ4jLZ0Dnjq2mlNP+Lr/kKqsFWTh32chukexs1Z05hD/Bo4l8xBWM0S8IHXykkJLDh/lcDuTO0M6KUPRvix6IBeyKPK2zMCS9tQ+Jyo8xRWVJ8h1gQ19aiknRtsvlps6moagDdhOo9WSzSBg2yT++8qwdcYPLUnls1fK7+DCckSa4hioi01N0dOSZSoMudMMi7FhyqkVCgI+cw/eTiZEx875tRXPi37ZATYCHWEM3zI9EDeM+MyX2y9O1d0czcjoldTGx8qgx+Bbsvpl69tOo5CcOx1FG62YthrdOL/q9dwkskTjahplO/jrJFLTg4o5wGuow+gB7+5D7UmN7LGp8zOL5birg7+44YfuQWl1R1ZjGSI+gjI8rvELhiYDRpEGW+72KMExAyhfsatmSMp/mF6iyhW2aNN2xfaKaMjTB3inqTdadKcU9qCusZ7f8acmjbHpbzW5fT3Tha6AVMQ81Ep/PXeQKD3gnb3ZAYe0bF8PZH8hd/qmQzQwo25hEPnziCBip/dIJx8ptGjWXyDTpRXPz5KsoDVolcC5sua/WhKb1tpksYqLIeBk8dR/3pZ2G8I8bYaqa8ksgETcDkLFBQQKaDbNdZskQ
+Content-Type: text/plain; charset="utf-8"
+Message-Id: <20261220-wpa-eap-sha256-v1-1-394b2dd6abf0@trustserv.de>
+X-B4-Tracking: v=1; b=H4sIANvUJ2sC/x3MMQqAMAxA0atIZgNttB28ijhEjTZLLS2oIN7d4
+ viG/x8oklUKDM0DWU4tesQK2zawBI67oK7VQIa8JTJ4JUbhhCUwOY/z4t3cWxbqBGqUsmx6/8N
+ xet8P/u+aNGAAAAA=
+X-Change-ID: 20261220-wpa-eap-sha256-bc65b41ae23e
+To: connman@lists.linux.dev
+X-Mailer: b4 0.14.2
+X-Developer-Signature: v=1; a=ed25519-sha256; t=1797772507; l=1455;
+ i=damnms@trustserv.de; s=20261220; h=from:subject:message-id;
+ bh=EYx2M/023R02QRQUNa3cDVYPQLD1fFZbUHYHY4BuVBo=;
+ b=VfV2pqYukJYl92HyYFueMyQ7EJp+BvWQBIl85wALfbmJGjsaGGwejk8xOo45P8iWM2Bi8EhaS
+ 4CYBjoZ9dpxDszpXpBFCvyMpKM9fX/M1XNEsDRTYOXuPfsqNB3Y/Brv
+X-Developer-Key: i=damnms@trustserv.de; a=ed25519;
+ pk=5UoqXiBghNecDy0DFzDT2wLRa13Vzb1JkCBqMr58Hk0=
+X-Endpoint-Received: by B4 Relay for damnms@trustserv.de/20261220 with
+ auth_id=1937
+X-Original-From: Oli Z <damnms@trustserv.de>
+Reply-To: damnms@trustserv.de
+Content-Transfer-Encoding: 7bit
 
-RFC 2131 section 4.1 has clients randomize the delay between
-retransmissions, so that clients that start together, after a power
-cut for example, do not go on retransmitting together. The DHCPv4
-client waits exactly 5 seconds between retransmissions of DISCOVER and
-REQUEST messages.
+From: Oli Z <damnms@trustserv.de>
 
-Vary each delay by up to a fifth either way: one second either way at
-5 seconds, as in the RFC's example. The average delays and the number
-of retransmissions are unchanged, so on average the client gives up
-after the same time as before.
+The scan code already maps an AP that offers only WPA-EAP-SHA256 to
+IEEE 802.1X security, but the network is then handed to wpa_supplicant
+with key_mgmt "WPA-EAP". wpa_supplicant finds no matching BSS, so
+WPA3-Enterprise only APs can not be used.
+
+Offer WPA-EAP-SHA256 in addition to WPA-EAP and set management frame
+protection to optional, as already done for PSK and SAE networks.
+
 ---
- gdhcp/client.c | 39 ++++++++++++++++++++++++++++++---------
- 1 file changed, 30 insertions(+), 9 deletions(-)
+Tested with ConnMan 2.0 and PEAP/MSCHAPv2 on RTL8852BE and RTL8852BS,
+with APs offering WPA-EAP only, both, and WPA-EAP-SHA256 only.
+---
+ gsupplicant/supplicant.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
 
-diff --git a/gdhcp/client.c b/gdhcp/client.c
-index 5039df60..c43ad110 100644
---- a/gdhcp/client.c
-+++ b/gdhcp/client.c
-@@ -56,9 +56,10 @@
- #define REQUEST_RETRIES 3
-=20
- /*
-- * How long to wait after each request in init-reboot state: the request
-- * is retransmitted after 1 and 3 seconds, and the client falls back to
-- * discovery after 5 seconds, as it did when it sent a single request.
-+ * How long to wait after each request in init-reboot state, before the
-+ * waits are randomized: the request is retransmitted after 1 and 3
-+ * seconds, and the client falls back to discovery after 5 seconds, as it
-+ * did when it sent a single request.
-  */
- static const unsigned int reboot_waits_ms[] =3D { 1000, 2000, 2000 };
-=20
-@@ -286,6 +287,26 @@ static guint timeout_start_ms(GDHCPClient *dhcp_client=
-, guint32 interval,
- 	return timeout_start_timespec(dhcp_client, &timeout, function, data);
- }
-=20
-+/*
-+ * RFC 2131, section 4.1: retransmission delays are randomized, so that
-+ * clients that start together, after a power cut for example, do not go
-+ * on retransmitting together. Vary the delay by up to a fifth either
-+ * way: one second either way at 5 seconds, as in the RFC's example.
-+ */
-+static guint timeout_start_random_ms(GDHCPClient *dhcp_client,
-+					guint32 interval, GSourceFunc function,
-+					gpointer data)
-+{
-+	guint32 spread =3D interval / 5;
-+	uint64_t rand;
-+
-+	__connman_util_get_random(&rand);
-+
-+	return timeout_start_ms(dhcp_client,
-+				interval - spread + rand % (2 * spread + 1),
-+				function, data);
-+}
-+
- /* Initialize the packet with the proper defaults */
- static void init_packet(GDHCPClient *dhcp_client, gpointer pkt, char type)
- {
-@@ -1728,8 +1749,8 @@ static void start_request(GDHCPClient *dhcp_client)
-=20
- 	send_request(dhcp_client);
-=20
--	dhcp_client->timeout =3D timeout_start_seconds(dhcp_client,
--							REQUEST_TIMEOUT,
-+	dhcp_client->timeout =3D timeout_start_random_ms(dhcp_client,
-+							REQUEST_TIMEOUT * 1000,
- 							request_timeout,
- 							dhcp_client);
- }
-@@ -2782,7 +2803,7 @@ static gboolean reboot_timeout(gpointer user_data)
- 						dhcp_client->retry_times);
- 		send_request(dhcp_client);
-=20
--		dhcp_client->timeout =3D timeout_start_ms(dhcp_client,
-+		dhcp_client->timeout =3D timeout_start_random_ms(dhcp_client,
- 				reboot_waits_ms[dhcp_client->retry_times],
- 				reboot_timeout, dhcp_client);
- 		return FALSE;
-@@ -3005,7 +3026,7 @@ int g_dhcp_client_start(GDHCPClient *dhcp_client, con=
-st char *last_address)
- 		dhcp_client->retry_times =3D 0;
- 		send_request(dhcp_client);
-=20
--		dhcp_client->timeout =3D timeout_start_ms(dhcp_client,
-+		dhcp_client->timeout =3D timeout_start_random_ms(dhcp_client,
- 							reboot_waits_ms[0],
- 							reboot_timeout,
- 							dhcp_client);
-@@ -3013,8 +3034,8 @@ int g_dhcp_client_start(GDHCPClient *dhcp_client, con=
-st char *last_address)
- 	}
- 	send_discover(dhcp_client, addr);
-=20
--	dhcp_client->timeout =3D timeout_start_seconds(dhcp_client,
--							DISCOVER_TIMEOUT,
-+	dhcp_client->timeout =3D timeout_start_random_ms(dhcp_client,
-+							DISCOVER_TIMEOUT * 1000,
- 							discover_timeout,
- 							dhcp_client);
- 	return 0;
---=20
-2.34.1
+diff --git a/gsupplicant/supplicant.c b/gsupplicant/supplicant.c
+index 5e2899536d76501836c295d69fbb20fab073f29b..b0f84086b0bc46d8b547450d9e45d6aa85fb190d 100644
+--- a/gsupplicant/supplicant.c
++++ b/gsupplicant/supplicant.c
+@@ -4963,7 +4963,9 @@ static void add_network_security(DBusMessageIter *dict, GSupplicantSSID *ssid)
+ 		add_network_security_proto(dict, ssid);
+ 		break;
+ 	case G_SUPPLICANT_SECURITY_IEEE8021X:
+-		key_mgmt = "WPA-EAP";
++		key_mgmt = "WPA-EAP WPA-EAP-SHA256";
++		ieee80211w = G_SUPPLICANT_MFP_OPTIONAL;
++		add_network_ieee80211w(dict, ssid, ieee80211w);
+ 		add_network_security_eap(dict, ssid);
+ 		add_network_security_ciphers(dict, ssid);
+ 		add_network_security_proto(dict, ssid);
+
+---
+base-commit: 9e46e4a021cd8566b942d1a72b41b14a0a58f506
+change-id: 20261220-wpa-eap-sha256-bc65b41ae23e
+
 
