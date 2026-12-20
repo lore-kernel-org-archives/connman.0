@@ -1,45 +1,45 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=54.36.141.1
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=46.105.79.72
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1797734028;
-	b=tLUVByW23SvKLftv0/nWyN4X7xG3CKjhBygShUweprxFMmCISpNYLZseBrc6OIxNjZvH
-	 V5pHslCNM39vEh44iSMrgLup3SbdSuIBR8MtXl2zkVsIBxmJyOY9tz2VkmJAq5xJBeZI3
-	 dHv3P2/DaSgtBz0zjgHEDtiG6NlFAEUnccxNO/jJeFCZOFCMeSdmFIDO916827OlVqe8N
-	 MvM2e/6556K26IZq/lGMoY0Wx2nRVQYIKbLWQseR4Oa/wbH85BtqDJnW6tC0vvmImbCjU
-	 QC0Jkfu/HVwGF0KekK3TyFo/gk0nBYN3N4FRqTPtp1Ntxjat7HN15KsscwQLVnJtCLg==
+	t=1797734029;
+	b=a6EfZSEcXus41IVLDOtB/4RPGZjhrH+f3FM+fVSUD9L9RJJ61eGkXo1F4O3M40umuYKX
+	 +qg71mnR7CJScIHxktttEN03dT1JzIOCqSNp5J14yDzoE679Q3Jx7QbFzmnO83JS9JU3E
+	 LvZ2iJckns3/eA2f/sDLeCrpMkrtNCbyNa+BvPL1M7LlbBlR7M+vFxTZoqJE97aTGo0eO
+	 sLRHesDTt030PQrwAWqNZetPjHvoT2otNeYdESCfHHM1jBFbzMsuvUe800mb2klubuToU
+	 RhdSifv6V3H0nhH8iwvHKC0pvPT6+zkpBHjSwU7EAYRkYsSQwObLwiJw+aYVHt7NFGw==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1797734028;
+	a=rsa-sha256; c=relaxed/relaxed; t=1797734029;
 	h=DMARC-Filter:Received:From:To:CC:Subject:Date:Message-ID:X-Mailer:
 	 In-Reply-To:References:MIME-Version:Content-Transfer-Encoding:
 	 Content-Type:X-Originating-IP:X-ClientProxiedBy:x-ovh-tracer-id:
 	 X-VR-SPAMSTATE:X-VR-SPAMSCORE:X-VR-SPAMCAUSE;
-	bh=+uXRAtUyceE1EuPLqsZ2+nmPd5lkXtWpx1ZYpEctwQ8=;
-	b=R++HKCTMCtxaokuqpJhmE9OTrStrpkBS3w4v+HdWq+iEG0ufn+TODcomZaBFpcTKKcF3
-	 PyWF5AJkNLLgXwz3qST8oLeZVqVla31DvmaKT2kdGjraKb7W0gm/YxyByMvdTO3bO+9Yq
-	 Rz9dRBZO9dvbG+YViMIrm1PTPa+h66JFoJpiOHykn0oDfK3YRJgENO8HBx81buP/Bw45h
-	 Tfyv2aW2NGHZ7VZYgSa/q1IWlz7KLN9DDWCMlWyG3ibkOG0iarTS3+7y6CfMrBS1M5vut
-	 effDzWoMSrd7oPLJyZQYZFic2t978Nh8K9iKIFWGWUx/KMvOStgcKfbKgUfvzcGb8iQ==
+	bh=IwWdsaM/ei6u/3RKL2/NL3tiBdhrQ1AqAKZzq2GH6P4=;
+	b=N1+f3ePggL6VIZxSjRSGd2fab2I3HznZJgcsEUoGw4NtYA86gfIP/4VBOHkRGlinB2/+
+	 QAbfUf9yPxEwSxZX4xUVVSQ5Vu6GxwuE7e/FtjNUehUwfQQksRLmQZXKJfPzM9Wm2TbuA
+	 ZVbsOdYts2Dz9+BsL1F8yaK4POhBlpgESE9eFq2rkkb7E0RnAFNuP+DdXDFfIKsWqIBK6
+	 RN7B0k3HTVF2JWHNPzNDwSqz+qloOEaFGUttcUk+JZgyTD5fauT+tVejMUPuz5wsYddir
+	 G+QfPkDfgLcWRUUVha7zgu611a+dDUMw+ayDBspO3pVVPccLqLwe9/XNs7MQfh3qynw==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=none header.from=samnazarko.co.uk;
 	spf=pass smtp.mailfrom=samnazarko.co.uk;
-	arc=none smtp.remote-ip=54.36.141.1
-Received: from smtpout1.r2.mail-out.ovh.net (smtpout1.r2.mail-out.ovh.net [54.36.141.1])
+	arc=none smtp.remote-ip=46.105.79.72
+Received: from 9.mo545.mail-out.ovh.net (9.mo545.mail-out.ovh.net [46.105.79.72])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 2695C606A31A
-	for <connman@lists.linux.dev>; Sun, 20 Dec 2026 02:33:47 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 2695C606A31A
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 4CC59606A31A
+	for <connman@lists.linux.dev>; Sun, 20 Dec 2026 02:33:49 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 4CC59606A31A
 Authentication-Results: smtp.subspace.kernel.org; dmarc=none (p=none dis=none) header.from=samnazarko.co.uk
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=samnazarko.co.uk
-Received: from ex.mail.ovh.net (unknown [10.108.54.84])
-	by mo511.mail-out.ovh.net (Postfix) with SMTP id 4jsQS43x2Mz9s4m
-	for <connman@lists.linux.dev>; Sun, 20 Dec 2026 02:33:40 +0000 (UTC)
+Received: from ex.mail.ovh.net (unknown [10.108.42.159])
+	by mo545.mail-out.ovh.net (Postfix) with SMTP id 4jsQS52Q5dz9s0R
+	for <connman@lists.linux.dev>; Sun, 20 Dec 2026 02:33:41 +0000 (UTC)
 From: Sam G Nazarko <email@samnazarko.co.uk>
 To: <connman@lists.linux.dev>
 CC: Sam G Nazarko <email@samnazarko.co.uk>
-Subject: [PATCH 1/3] gdhcp: Retransmit the INIT-REBOOT request
-Date: Sun, 20 Dec 2026 02:33:13 +0000
-Message-ID: <20261220023315.8149-2-email@samnazarko.co.uk>
+Subject: [PATCH 3/3] gdhcp: Retransmit the first DISCOVER after one second
+Date: Sun, 20 Dec 2026 02:33:15 +0000
+Message-ID: <20261220023315.8149-4-email@samnazarko.co.uk>
 X-Mailer: git-send-email 2.34.1
 In-Reply-To: <20261220023315.8149-1-email@samnazarko.co.uk>
 References: <20261220023315.8149-1-email@samnazarko.co.uk>
@@ -56,98 +56,66 @@ Content-Transfer-Encoding: quoted-printable
 Content-Type: text/plain
 X-ClientProxiedBy: CAS11.indiv.local (172.16.1.11) To DAG16EX2.indiv.local
  (172.16.2.162)
-x-ovh-tracer-id: 4504725529265098732
+x-ovh-tracer-id: 4505007002704465900
 X-VR-SPAMSTATE: OK
 X-VR-SPAMSCORE: 0
-X-VR-SPAMCAUSE: dmFkZTGoPpIxx9Ffzz8XdMyoIouY0zCSN1PzfbZCZnigSw40BKOsd8MjhPxO80Y5COHf+yIwXuolzg4SgaJ4jLZ0Dnjq2mlNP+Lr/kKqsFWTh32chukexs1Z05hD/Bo4l8xBWM0S8IHXykkJLDh/lcDuTO0M6KUPRvix6IBeyKPK2zMCS9tQ+Jyo8xRWVJ8h1gQ19aiknRtsvlps6moagDdhOo9WSzSBg2yT++8qwdcYPLUnls1fK7+DCckSa4hioi01N0dOSZSoMudMMi7FhyqkVCgI+cw/eTiZEx875tRXPi37ZATYCHWEM3zI9EDeM+MyX2y9O1d0czcjoldTGx8qgx+Bje50IXl8PtGUrMl75jo6Vexlkbcq5K2W7GPqXGV+mnpuQwU2tMYKGNnFeoL9/AH0Rpy3mEcdMyKTvNIz3tvjUkdqaFoGvvGKJriWjtTz0FEKWACUbgBx3vNXgdVe6z45BxHEEr3xSLfztjXha4dlXP7L4sS0zaF7ORJiu5jus0JVltq/LJQvPRNC+/wZ99h9i/wCMW845kzmzBHVX4FjuKXQPTMHdzS6oRv8H2OhAlrvfooIRUYQMyEFSp9I0Luxp0UsPNksHXsewXDKOFpmWBi647FVzZqQsXphFtx8zM3inLjIG6TPJLeh7a8eiRfX2A/+t81ctdh6aDYDSn5SYg
+X-VR-SPAMCAUSE: dmFkZTGoPpIxx9Ffzz8XdMyoIouY0zCSN1PzfbZCZnigSw40BKOsd8MjhPxO80Y5COHf+yIwXuolzg4SgaJ4jLZ0Dnjq2mlNP+Lr/kKqsFWTh32chukexs1Z05hD/Bo4l8xBWM0S8IHXykkJLDh/lcDuTO0M6KUPRvix6IBeyKPK2zMCS9tQ+Jyo8xRWVJ8h1gQ19aiknRtsvlps6moagDdhOo9WSzSBg2yT++8qwdcYPLUnls1fK7+DCckSa4hioi01N0dOSZSoMudMMi7FhyqkVCgI+cw/eTiZEx875tRXPi37ZATYCHWEM3zI9EDeM+MyX2y9O1d0czcjoldTGx8qgx+BqGPUEMEKZNpQQ8++i2wNUPxYAHYnW6WYcXaKNTgoLiOLAQY4LVrMRSoe1I70TQFyxnRsw3Z6sWNCQHtRTVM8//d35B8p6C82cj7Bn4VWC/fUoZ4wJh4dCrJ4kmdpg+ZDJAsuzSX4I1iKLEX3aWKwaFPQS9/E5a5lxqV2ajM+yWn3IpsNXEPTn6W1M5SxTiGtFMJ93VN9ZnoTWHhnet/0qwi1IeHnd8tUVPBWr5eCaNPo3PFLhiIuiFrCWLH9k3z0H3Oy/zuqw6i2i2R7BGTUKlleh0SEvxehJKyrhFccu5HgXjVXSV3Mykd7AYmsCIn/J2E63tc1mD12tHQ5wjoVwQ
 
-A client that remembers its address sends a single DHCPREQUEST in
-init-reboot state, and falls back to discovery if nothing comes back
-within 5 seconds, taking the silence to mean that the server does not
-know the address. But the request goes out as soon as the link comes
-up, and some networks pass no traffic for a while after that: behind a
-UniFi Flex Mini 2.5G switch, a capture on the client showed nothing
-passing in either direction for 4 to 6 seconds after link-up, although
-the PHY reported the link up and both receivers ready throughout. When
-the request is lost, the client spends 5 seconds, and a whole discovery
-exchange, getting an address that the server would have acknowledged
-at once.
+The first DISCOVER can be lost like the init-reboot request: it goes
+out as the link comes up, or, after an unanswered init-reboot request,
+5 seconds later, when the network may still pass no traffic. The
+client then waits another 5 seconds before it tries again. Behind a
+UniFi Flex Mini 2.5G switch, which passed nothing for 4 to 6 seconds
+after link-up, that left a client without an address for about 10.4
+seconds instead of 5.4.
 
-RFC 2131 section 4.4.2 has the client retransmit the request before it
-reverts to discovery. Retransmit it after 1 and 3 seconds, and fall
-back to discovery after 5 seconds as before, so that a server that
-stays silent, because the client has moved to another network for
-example, is given up on no later than now. When the network starts
-passing traffic within 3 seconds, a retransmission gets the address
-confirmed without discovery; behind the switch above, the silence
-outlasted these retransmissions too.
+RFC 2131 section 4.1 bases the delay before the first retransmission on
+the characteristics of the network, giving 4 seconds as the example for
+a 10 Mbit/s Ethernet. Retransmit the first DISCOVER after 1 second, and
+allow one more retransmission, so that the client still gives up after
+about 30 seconds when there is no server. Behind the same switch, the
+first DISCOVER was lost in 2 of 6 link-ups, and its retransmission a
+second later gave the client its address after about 6.4 seconds.
 ---
- gdhcp/client.c | 35 +++++++++++++++++++++++++++++++----
- 1 file changed, 31 insertions(+), 4 deletions(-)
+ gdhcp/client.c | 17 +++++++++++++----
+ 1 file changed, 13 insertions(+), 4 deletions(-)
 
 diff --git a/gdhcp/client.c b/gdhcp/client.c
-index 976773ac..5039df60 100644
+index c43ad110..3dc0dcb2 100644
 --- a/gdhcp/client.c
 +++ b/gdhcp/client.c
-@@ -55,6 +55,13 @@
+@@ -50,7 +50,15 @@
+ #include "common.h"
+=20
+ #define DISCOVER_TIMEOUT 5
+-#define DISCOVER_RETRIES 6
++#define DISCOVER_RETRIES 7
++
++/*
++ * The first DISCOVER is retransmitted after 1 second rather than after
++ * DISCOVER_TIMEOUT, as a DISCOVER sent as the link comes up can be lost.
++ * The extra retransmission keeps the time before giving up at about 30
++ * seconds.
++ */
++#define DISCOVER_FIRST_TIMEOUT_MS 1000
+=20
  #define REQUEST_TIMEOUT 5
  #define REQUEST_RETRIES 3
-=20
-+/*
-+ * How long to wait after each request in init-reboot state: the request
-+ * is retransmitted after 1 and 3 seconds, and the client falls back to
-+ * discovery after 5 seconds, as it did when it sent a single request.
-+ */
-+static const unsigned int reboot_waits_ms[] =3D { 1000, 2000, 2000 };
-+
- typedef enum _listen_mode {
- 	L_NONE,
- 	L2,
-@@ -2762,6 +2769,25 @@ static gboolean discover_timeout(gpointer user_data)
- static gboolean reboot_timeout(gpointer user_data)
- {
- 	GDHCPClient *dhcp_client =3D user_data;
-+
-+	/*
-+	 * RFC 2131, section 4.4.2: retransmit the request before reverting
-+	 * to discovery. A request sent just as the link comes up is often
-+	 * lost, and the server would answer the next one.
-+	 */
-+	if ((size_t) dhcp_client->retry_times + 1 <
-+					G_N_ELEMENTS(reboot_waits_ms)) {
-+		dhcp_client->retry_times++;
-+		debug(dhcp_client, "retransmit init-reboot request (retries %d)",
-+						dhcp_client->retry_times);
-+		send_request(dhcp_client);
-+
-+		dhcp_client->timeout =3D timeout_start_ms(dhcp_client,
-+				reboot_waits_ms[dhcp_client->retry_times],
-+				reboot_timeout, dhcp_client);
-+		return FALSE;
-+	}
-+
- 	dhcp_client->retry_times =3D 0;
- 	dhcp_client->requested_ip =3D 0;
- 	dhcp_client->state =3D INIT_SELECTING;
-@@ -2976,12 +3002,13 @@ int g_dhcp_client_start(GDHCPClient *dhcp_client, c=
-onst char *last_address)
- 		debug(dhcp_client, "DHCP client start with state init_reboot");
- 		dhcp_client->requested_ip =3D addr;
- 		dhcp_client->state =3D REBOOTING;
-+		dhcp_client->retry_times =3D 0;
- 		send_request(dhcp_client);
-=20
--		dhcp_client->timeout =3D timeout_start_seconds(dhcp_client,
--								REQUEST_TIMEOUT,
--								reboot_timeout,
--								dhcp_client);
-+		dhcp_client->timeout =3D timeout_start_ms(dhcp_client,
-+							reboot_waits_ms[0],
-+							reboot_timeout,
-+							dhcp_client);
- 		return 0;
- 	}
+@@ -3035,9 +3043,10 @@ int g_dhcp_client_start(GDHCPClient *dhcp_client, co=
+nst char *last_address)
  	send_discover(dhcp_client, addr);
+=20
+ 	dhcp_client->timeout =3D timeout_start_random_ms(dhcp_client,
+-							DISCOVER_TIMEOUT * 1000,
+-							discover_timeout,
+-							dhcp_client);
++					dhcp_client->retry_times =3D=3D 0 ?
++						DISCOVER_FIRST_TIMEOUT_MS :
++						DISCOVER_TIMEOUT * 1000,
++					discover_timeout, dhcp_client);
+ 	return 0;
+ }
+=20
 --=20
 2.34.1
 
